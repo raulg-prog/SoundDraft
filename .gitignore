@@ -1,0 +1,18 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Node / Web
+node_modules/
+dist/
+build/
+.wrangler/
+
+# Secrets & OS
+.env
+.env.local
+.DS_Store
+Thumbs.db
