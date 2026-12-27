@@ -1,0 +1,2213 @@
+{
+  "snapshot": {
+    "charts_and_deezer": "2026-12-27",
+    "releases_and_views": [
+      "2026-12-14",
+      "2026-12-20"
+    ]
+  },
+  "artists": [
+    {
+      "id": "0f919894-4fce-569c-94d9-79cee883b256",
+      "name": "Kendrick Lamar",
+      "primary_genre": "RAP",
+      "eligible_genres": [
+        "RAP"
+      ],
+      "mbid": "381086ea-f511-4aba-bdf9-71c753dc5077",
+      "deezer_id": 525046,
+      "wiki_slug": "Kendrick_Lamar"
+    },
+    {
+      "id": "8a0b992c-5e7e-53c3-bb25-467b2afd2593",
+      "name": "Drake",
+      "primary_genre": "RAP",
+      "eligible_genres": [
+        "RAP"
+      ],
+      "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+      "deezer_id": 246791,
+      "wiki_slug": "Drake_(musician)"
+    },
+    {
+      "id": "4f57645b-a35c-5451-900e-cabd7c645c94",
+      "name": "Eminem",
+      "primary_genre": "RAP",
+      "eligible_genres": [
+        "RAP"
+      ],
+      "mbid": "b95ce3ff-3d05-4e87-9e01-c97b66af13d4",
+      "deezer_id": 13,
+      "wiki_slug": "Eminem"
+    },
+    {
+      "id": "2f56f704-de22-5e03-b7db-ebecca07ad2a",
+      "name": "Travis Scott",
+      "primary_genre": "RAP",
+      "eligible_genres": [
+        "RAP"
+      ],
+      "mbid": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6",
+      "deezer_id": 4495513,
+      "wiki_slug": "Travis_Scott"
+    },
+    {
+      "id": "73f02035-234d-51e6-9b3d-64b1ee11d2a7",
+      "name": "Nicki Minaj",
+      "primary_genre": "RAP",
+      "eligible_genres": [
+        "RAP"
+      ],
+      "mbid": "1036b808-f58c-4a3e-b461-a2c4492ecf1b",
+      "deezer_id": 382937,
+      "wiki_slug": "Nicki_Minaj"
+    },
+    {
+      "id": "ca68ff23-7475-5929-bd32-bff292244459",
+      "name": "Denzel Curry",
+      "primary_genre": "RAP",
+      "eligible_genres": [
+        "RAP"
+      ],
+      "mbid": "5f95440d-7737-4a36-9bcf-c05337f7129b",
+      "deezer_id": 5131091,
+      "wiki_slug": "Denzel_Curry"
+    },
+    {
+      "id": "f69c30ef-284e-54a8-9a64-eba836e444fa",
+      "name": "Little Simz",
+      "primary_genre": "RAP",
+      "eligible_genres": [
+        "RAP"
+      ],
+      "mbid": "3cdb40fe-a63e-4bb9-b40d-17cda5f50979",
+      "deezer_id": 4578590,
+      "wiki_slug": "Little_Simz"
+    },
+    {
+      "id": "d656be57-018f-5b61-9879-3eb1965c4954",
+      "name": "JID",
+      "primary_genre": "RAP",
+      "eligible_genres": [
+        "RAP"
+      ],
+      "mbid": "d616b606-cf6a-4b6e-ab0f-e253b8db6610",
+      "deezer_id": 8409650,
+      "wiki_slug": "JID"
+    },
+    {
+      "id": "5736502d-cc0d-54e8-b811-83e8942b709c",
+      "name": "Doechii",
+      "primary_genre": "RAP",
+      "eligible_genres": [
+        "RAP"
+      ],
+      "mbid": "9f75277c-b283-4846-ac8c-f932255cd0ac",
+      "deezer_id": 51965252,
+      "wiki_slug": "Doechii"
+    },
+    {
+      "id": "f4f2a13f-8cea-5b3b-aa64-ac134bcc7ea3",
+      "name": "Saba",
+      "primary_genre": "RAP",
+      "eligible_genres": [
+        "RAP"
+      ],
+      "mbid": "057d211a-fba8-42d7-ad14-41f41d6f762f",
+      "deezer_id": 253278,
+      "wiki_slug": "Saba_(rapper)"
+    },
+    {
+      "id": "dcbd9ce2-6c01-5a1a-a95d-9de24453409c",
+      "name": "Taylor Swift",
+      "primary_genre": "POP",
+      "eligible_genres": [
+        "POP"
+      ],
+      "mbid": "20244d07-534f-4eff-b4d4-930878889970",
+      "deezer_id": 12246,
+      "wiki_slug": "Taylor_Swift"
+    },
+    {
+      "id": "70b888cb-1759-5c8c-ad4a-aa695329d971",
+      "name": "Ariana Grande",
+      "primary_genre": "POP",
+      "eligible_genres": [
+        "POP"
+      ],
+      "mbid": "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387",
+      "deezer_id": 1562681,
+      "wiki_slug": "Ariana_Grande"
+    },
+    {
+      "id": "bf6dfdf4-a833-5ecf-a58e-8d782c4a4680",
+      "name": "Dua Lipa",
+      "primary_genre": "POP",
+      "eligible_genres": [
+        "POP"
+      ],
+      "mbid": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+      "deezer_id": 8706544,
+      "wiki_slug": "Dua_Lipa"
+    },
+    {
+      "id": "7317765a-d65a-5a73-9b06-b858a93d56ec",
+      "name": "Billie Eilish",
+      "primary_genre": "POP",
+      "eligible_genres": [
+        "POP"
+      ],
+      "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+      "deezer_id": 9635624,
+      "wiki_slug": "Billie_Eilish"
+    },
+    {
+      "id": "5c1ea521-a3e9-54de-900c-6ce537bf18d0",
+      "name": "Lady Gaga",
+      "primary_genre": "POP",
+      "eligible_genres": [
+        "POP"
+      ],
+      "mbid": "650e7db6-b795-4eb5-a702-5ea2fc46c848",
+      "deezer_id": 75491,
+      "wiki_slug": "Lady_Gaga"
+    },
+    {
+      "id": "94da5cc0-eb3f-5efb-afd3-a1c08d44573a",
+      "name": "Carly Rae Jepsen",
+      "primary_genre": "POP",
+      "eligible_genres": [
+        "POP"
+      ],
+      "mbid": "09887aa7-226e-4ecc-9a0c-02d2ae5777e1",
+      "deezer_id": 1002521,
+      "wiki_slug": "Carly_Rae_Jepsen"
+    },
+    {
+      "id": "fefc256e-4494-5fd6-bd29-2f5eb5c8b883",
+      "name": "Griff",
+      "primary_genre": "POP",
+      "eligible_genres": [
+        "POP"
+      ],
+      "mbid": "b711d64a-32d1-4605-a366-0205d7256dc3",
+      "deezer_id": 68939572,
+      "wiki_slug": "Griff_(singer)"
+    },
+    {
+      "id": "c677f395-6391-58a4-93a0-47cfaa65dfe2",
+      "name": "Maisie Peters",
+      "primary_genre": "POP",
+      "eligible_genres": [
+        "POP"
+      ],
+      "mbid": "c2f6c57f-27ba-4c0d-b2fd-3348961e79a1",
+      "deezer_id": 13022633,
+      "wiki_slug": "Maisie_Peters"
+    },
+    {
+      "id": "8a8ecf33-d9b9-51a5-9880-d2961134eb28",
+      "name": "Rina Sawayama",
+      "primary_genre": "POP",
+      "eligible_genres": [
+        "POP"
+      ],
+      "mbid": "52494f9b-789d-4467-bcaf-9915e70cc8f6",
+      "deezer_id": 4680004,
+      "wiki_slug": "Rina_Sawayama"
+    },
+    {
+      "id": "35144b70-05c7-5f0e-9a06-e9f6d4de5710",
+      "name": "Holly Humberstone",
+      "primary_genre": "POP",
+      "eligible_genres": [
+        "POP"
+      ],
+      "mbid": "736c8ea9-b5c3-4c5f-8782-28e633f0c084",
+      "deezer_id": 83527112,
+      "wiki_slug": "Holly_Humberstone"
+    },
+    {
+      "id": "4d565705-c96b-5812-a0f2-1d4c73eec0a9",
+      "name": "Beyoncé",
+      "primary_genre": "RNB",
+      "eligible_genres": [
+        "RNB"
+      ],
+      "mbid": "859d0860-d480-4efd-970c-c05d5f1776b8",
+      "deezer_id": 145,
+      "wiki_slug": "Beyoncé"
+    },
+    {
+      "id": "455a359c-9931-59b7-8a44-f06e563f3fc7",
+      "name": "The Weeknd",
+      "primary_genre": "RNB",
+      "eligible_genres": [
+        "RNB"
+      ],
+      "mbid": "c8b03190-306c-4120-bb0b-6f2ebfc06ea9",
+      "deezer_id": 4050205,
+      "wiki_slug": "The_Weeknd"
+    },
+    {
+      "id": "a1031d3b-ee31-5c8f-9339-18e1ee0323fe",
+      "name": "SZA",
+      "primary_genre": "RNB",
+      "eligible_genres": [
+        "RNB"
+      ],
+      "mbid": "272989c8-5535-492d-a25c-9f58803e027f",
+      "deezer_id": 5531258,
+      "wiki_slug": "SZA"
+    },
+    {
+      "id": "8197a58c-4fd1-5314-9ff8-d017bfbc6e88",
+      "name": "Frank Ocean",
+      "primary_genre": "RNB",
+      "eligible_genres": [
+        "RNB"
+      ],
+      "mbid": "e520459c-dff4-491d-a6e4-c97be35e0044",
+      "deezer_id": 1350335,
+      "wiki_slug": "Frank_Ocean"
+    },
+    {
+      "id": "3e32c15a-ab62-5ad8-948e-bc2b19187dc7",
+      "name": "Usher",
+      "primary_genre": "RNB",
+      "eligible_genres": [
+        "RNB"
+      ],
+      "mbid": "3414d446-735a-443c-931f-10634f57e5b9",
+      "deezer_id": 17,
+      "wiki_slug": "Usher_(musician)"
+    },
+    {
+      "id": "9cee09e4-aaad-55b4-845b-d3ecd57885b8",
+      "name": "Victoria Monét",
+      "primary_genre": "RNB",
+      "eligible_genres": [
+        "RNB"
+      ],
+      "mbid": "28d83274-26ab-4a6a-b9ff-340f4784e7dd",
+      "deezer_id": 5000503,
+      "wiki_slug": "Victoria_Monét"
+    },
+    {
+      "id": "9ef69d3b-f4bd-5cef-ae19-afd1ef906cac",
+      "name": "Ravyn Lenae",
+      "primary_genre": "RNB",
+      "eligible_genres": [
+        "RNB"
+      ],
+      "mbid": "94c64122-dbd4-4927-b2fa-f204b0b4b0c2",
+      "deezer_id": 8973774,
+      "wiki_slug": "Ravyn_Lenae"
+    },
+    {
+      "id": "a1393c0e-9993-503b-8607-ba9db5b01d13",
+      "name": "Cleo Sol",
+      "primary_genre": "RNB",
+      "eligible_genres": [
+        "RNB"
+      ],
+      "mbid": "37e87694-b263-4ff4-839f-463f78cfef54",
+      "deezer_id": 1428258,
+      "wiki_slug": "Cleo_Sol"
+    },
+    {
+      "id": "30ee971c-651d-5cea-911e-b5f8f347f21d",
+      "name": "Muni Long",
+      "primary_genre": "RNB",
+      "eligible_genres": [
+        "RNB"
+      ],
+      "mbid": "66acfbaf-a28e-49c1-aeff-ef92e4358d90",
+      "deezer_id": 230831685,
+      "wiki_slug": "Muni_Long"
+    },
+    {
+      "id": "d2ae3dca-1099-5e91-aa14-e9bc935d6c66",
+      "name": "Leon Bridges",
+      "primary_genre": "RNB",
+      "eligible_genres": [
+        "RNB"
+      ],
+      "mbid": "69d9dfd7-19b7-4a75-8a53-9f733fb5d774",
+      "deezer_id": 7420680,
+      "wiki_slug": "Leon_Bridges"
+    },
+    {
+      "id": "a89b54b6-97d7-5aa2-94f7-916abc5c57cc",
+      "name": "Metallica",
+      "primary_genre": "RCK",
+      "eligible_genres": [
+        "RCK"
+      ],
+      "mbid": "65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
+      "deezer_id": 119,
+      "wiki_slug": "Metallica"
+    },
+    {
+      "id": "d20d0823-e0d2-54cf-bdd6-e1c3a6f92e27",
+      "name": "Foo Fighters",
+      "primary_genre": "RCK",
+      "eligible_genres": [
+        "RCK"
+      ],
+      "mbid": "67f66c07-6e61-4026-ade5-7e782fad3a5d",
+      "deezer_id": 566,
+      "wiki_slug": "Foo_Fighters"
+    },
+    {
+      "id": "589b8c37-8cc6-57c6-a969-d653c033787a",
+      "name": "Linkin Park",
+      "primary_genre": "RCK",
+      "eligible_genres": [
+        "RCK"
+      ],
+      "mbid": "f59c5520-5f46-4d2c-b2c4-822eabf53419",
+      "deezer_id": 92,
+      "wiki_slug": "Linkin_Park"
+    },
+    {
+      "id": "2239a016-217a-5293-91a0-0b494699ca6d",
+      "name": "Queen",
+      "primary_genre": "RCK",
+      "eligible_genres": [
+        "RCK"
+      ],
+      "mbid": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+      "deezer_id": 412,
+      "wiki_slug": "Queen_(band)"
+    },
+    {
+      "id": "61d76217-83cf-5e3a-81cf-54b43846f1f2",
+      "name": "AC/DC",
+      "primary_genre": "RCK",
+      "eligible_genres": [
+        "RCK"
+      ],
+      "mbid": "66c662b6-6e2f-4930-8610-912e24c63ed1",
+      "deezer_id": 115,
+      "wiki_slug": "AC/DC"
+    },
+    {
+      "id": "a74c13e4-2048-5744-bca6-1e15fc211092",
+      "name": "Turnstile",
+      "primary_genre": "RCK",
+      "eligible_genres": [
+        "RCK"
+      ],
+      "mbid": "7b748dac-f5ce-45a7-9b95-c1d8b5b013ed",
+      "deezer_id": 1072674,
+      "wiki_slug": "Turnstile_(band)"
+    },
+    {
+      "id": "43b21afa-bd90-56b5-96a4-28e76406c5d9",
+      "name": "Spiritbox",
+      "primary_genre": "RCK",
+      "eligible_genres": [
+        "RCK"
+      ],
+      "mbid": "9c935736-7530-41e4-b776-1dbcf534c061",
+      "deezer_id": 13321745,
+      "wiki_slug": "Spiritbox"
+    },
+    {
+      "id": "7e20dd8c-cdb6-5e84-92bf-188423519641",
+      "name": "Sleep Token",
+      "primary_genre": "RCK",
+      "eligible_genres": [
+        "RCK"
+      ],
+      "mbid": "775ad383-ac2d-479a-af9d-b561442cb749",
+      "deezer_id": 11025166,
+      "wiki_slug": "Sleep_Token"
+    },
+    {
+      "id": "a00b6ddd-bd11-5695-a4e4-da85bcabefa8",
+      "name": "The Warning",
+      "primary_genre": "RCK",
+      "eligible_genres": [
+        "RCK"
+      ],
+      "mbid": "7f625f35-7e53-4f08-9201-16643979484b",
+      "deezer_id": 7716640,
+      "wiki_slug": "The_Warning_(band)"
+    },
+    {
+      "id": "9bcfe91b-f999-55c8-a077-50de43cad2de",
+      "name": "Mammoth WVH",
+      "primary_genre": "RCK",
+      "eligible_genres": [
+        "RCK"
+      ],
+      "mbid": "49a6efb9-9b52-44ce-8167-7cb1c21a8c45",
+      "deezer_id": 112937382,
+      "wiki_slug": "Mammoth_(band)"
+    },
+    {
+      "id": "4011354e-0479-566b-be31-df8108f85d60",
+      "name": "Bad Bunny",
+      "primary_genre": "LAT",
+      "eligible_genres": [
+        "LAT"
+      ],
+      "mbid": "89aa5ecb-59ad-46f5-b3eb-2d424e941f19",
+      "deezer_id": 10583405,
+      "wiki_slug": "Bad_Bunny"
+    },
+    {
+      "id": "e95e21a6-49ae-5394-9414-19fda0649e11",
+      "name": "Shakira",
+      "primary_genre": "LAT",
+      "eligible_genres": [
+        "LAT"
+      ],
+      "mbid": "bf24ca37-25f4-4e34-9aec-460b94364cfc",
+      "deezer_id": 160,
+      "wiki_slug": "Shakira"
+    },
+    {
+      "id": "46e12993-b1d6-587a-b5fa-370df026ddf0",
+      "name": "Karol G",
+      "primary_genre": "LAT",
+      "eligible_genres": [
+        "LAT"
+      ],
+      "mbid": "de22adae-f8ac-414f-b653-b0162611bd60",
+      "deezer_id": 5297021,
+      "wiki_slug": "Karol_G"
+    },
+    {
+      "id": "fce72f01-157e-54c3-b788-1667fe37f050",
+      "name": "J Balvin",
+      "primary_genre": "LAT",
+      "eligible_genres": [
+        "LAT"
+      ],
+      "mbid": "5bdeb32d-56a5-4b6d-a768-264101fa0a0a",
+      "deezer_id": 4860761,
+      "wiki_slug": "J_Balvin"
+    },
+    {
+      "id": "ed003f06-f5f1-55da-a674-d0ae7a39d6a1",
+      "name": "Rosalía",
+      "primary_genre": "LAT",
+      "eligible_genres": [
+        "LAT"
+      ],
+      "mbid": "25f3abd9-63b5-471a-bd25-feb9672dfa11",
+      "deezer_id": 554792,
+      "wiki_slug": "Rosalía"
+    },
+    {
+      "id": "604c9961-2dbc-568b-8919-ea3e8879fcfb",
+      "name": "Rauw Alejandro",
+      "primary_genre": "LAT",
+      "eligible_genres": [
+        "LAT"
+      ],
+      "mbid": "197b70c7-8910-4030-ad03-632d82aa40e3",
+      "deezer_id": 11289472,
+      "wiki_slug": "Rauw_Alejandro"
+    },
+    {
+      "id": "26034c06-9773-5700-9316-74bd34443efb",
+      "name": "Young Miko",
+      "primary_genre": "LAT",
+      "eligible_genres": [
+        "LAT"
+      ],
+      "mbid": "c4442130-e7f2-40aa-bcab-b921cc45a365",
+      "deezer_id": 139171932,
+      "wiki_slug": "Young_Miko"
+    },
+    {
+      "id": "cf41db1d-9570-52f3-82a5-f128b76db2ac",
+      "name": "Natalia Lafourcade",
+      "primary_genre": "LAT",
+      "eligible_genres": [
+        "LAT"
+      ],
+      "mbid": "2ceb4e66-4eaa-4dba-ad3a-30df3b742557",
+      "deezer_id": 6722,
+      "wiki_slug": "Natalia_Lafourcade"
+    },
+    {
+      "id": "19b34604-db34-52dc-a449-7884b7794e9f",
+      "name": "Nathy Peluso",
+      "primary_genre": "LAT",
+      "eligible_genres": [
+        "LAT"
+      ],
+      "mbid": "88e70937-92ae-4a15-bfc6-a94940ce916b",
+      "deezer_id": 12346612,
+      "wiki_slug": "Nathy_Peluso"
+    },
+    {
+      "id": "bf7e1215-fe3b-5488-b675-92ac5dae8b06",
+      "name": "Villano Antillano",
+      "primary_genre": "LAT",
+      "eligible_genres": [
+        "LAT"
+      ],
+      "mbid": "f6707e26-2a9a-49af-8607-9f8c7f7c2dc9",
+      "deezer_id": 53825042,
+      "wiki_slug": "Villano_Antillano"
+    },
+    {
+      "id": "4d67009c-1182-504f-8dae-2f578857a108",
+      "name": "Dolly Parton",
+      "primary_genre": "CTY",
+      "eligible_genres": [
+        "CTY"
+      ],
+      "mbid": "1d543e07-d0d2-4834-a8db-d65c50c2a856",
+      "deezer_id": 8741,
+      "wiki_slug": "Dolly_Parton"
+    },
+    {
+      "id": "b0ad1aa5-f368-5bf0-8181-1660637d1727",
+      "name": "Luke Combs",
+      "primary_genre": "CTY",
+      "eligible_genres": [
+        "CTY"
+      ],
+      "mbid": "c20ee61f-071f-4e65-9c81-45ee931a54ce",
+      "deezer_id": 9626504,
+      "wiki_slug": "Luke_Combs"
+    },
+    {
+      "id": "5a4fe8f8-0857-5312-b4e4-e16b31e1725b",
+      "name": "Morgan Wallen",
+      "primary_genre": "CTY",
+      "eligible_genres": [
+        "CTY"
+      ],
+      "mbid": "2077273e-eaa1-4f49-903c-f286ededecb9",
+      "deezer_id": 7188840,
+      "wiki_slug": "Morgan_Wallen"
+    },
+    {
+      "id": "ed99bdf6-ec93-5c00-bb0e-bf309185d627",
+      "name": "Carrie Underwood",
+      "primary_genre": "CTY",
+      "eligible_genres": [
+        "CTY"
+      ],
+      "mbid": "70f0e309-5418-49b6-a130-666e2f76eecd",
+      "deezer_id": 4388,
+      "wiki_slug": "Carrie_Underwood"
+    },
+    {
+      "id": "b1cdf25d-4ece-5c5c-9264-5299f379ea32",
+      "name": "Chris Stapleton",
+      "primary_genre": "CTY",
+      "eligible_genres": [
+        "CTY"
+      ],
+      "mbid": "71d58182-aa37-4c04-b21a-efe46ea0f221",
+      "deezer_id": 343290,
+      "wiki_slug": "Chris_Stapleton"
+    },
+    {
+      "id": "5dd8e3d8-7930-5705-871a-9cdb7e103e78",
+      "name": "Megan Moroney",
+      "primary_genre": "CTY",
+      "eligible_genres": [
+        "CTY"
+      ],
+      "mbid": "9eb2030a-c311-4cbf-a8f2-c57a58aa18ce",
+      "deezer_id": 122856502,
+      "wiki_slug": "Megan_Moroney"
+    },
+    {
+      "id": "c0d4b8ba-0aad-5122-a236-7f8a16d665c2",
+      "name": "Zach Top",
+      "primary_genre": "CTY",
+      "eligible_genres": [
+        "CTY"
+      ],
+      "mbid": "9939a762-5ca9-4c12-a735-0d62e21df4e3",
+      "deezer_id": 129324502,
+      "wiki_slug": "Zach_Top"
+    },
+    {
+      "id": "f2234e81-6363-5376-91a0-5fdf0b934b8b",
+      "name": "Hailey Whitters",
+      "primary_genre": "CTY",
+      "eligible_genres": [
+        "CTY"
+      ],
+      "mbid": "684875cb-f334-4979-8043-ee8ec91000b9",
+      "deezer_id": 8702226,
+      "wiki_slug": "Hailey_Whitters"
+    },
+    {
+      "id": "5aafd60f-abce-5507-955f-e588966c68c4",
+      "name": "Sierra Ferrell",
+      "primary_genre": "CTY",
+      "eligible_genres": [
+        "CTY"
+      ],
+      "mbid": "4a27848e-ffdc-45d2-bed4-f5d62b85dc3e",
+      "deezer_id": 109798502,
+      "wiki_slug": "Sierra_Ferrell"
+    },
+    {
+      "id": "cedeb77a-7e84-5c7a-a23f-71f5755c07a7",
+      "name": "Charley Crockett",
+      "primary_genre": "CTY",
+      "eligible_genres": [
+        "CTY"
+      ],
+      "mbid": "cf391be8-a609-4fcf-8de1-0eff6b639ae5",
+      "deezer_id": 7842330,
+      "wiki_slug": "Charley_Crockett"
+    },
+    {
+      "id": "2847bbdd-f8c0-5dba-b75d-4446e7da20de",
+      "name": "Calvin Harris",
+      "primary_genre": "EDM",
+      "eligible_genres": [
+        "EDM"
+      ],
+      "mbid": "8dd98bdc-80ec-4e93-8509-2f46bafc09a7",
+      "deezer_id": 12178,
+      "wiki_slug": "Calvin_Harris"
+    },
+    {
+      "id": "7c03e3e8-4e1c-5ebe-8ced-b0b455059e48",
+      "name": "David Guetta",
+      "primary_genre": "EDM",
+      "eligible_genres": [
+        "EDM"
+      ],
+      "mbid": "302bd7b9-d012-4360-897a-93b00c855680",
+      "deezer_id": 542,
+      "wiki_slug": "David_Guetta"
+    },
+    {
+      "id": "d1c35ac2-1587-5b64-850d-c4af43379308",
+      "name": "Skrillex",
+      "primary_genre": "EDM",
+      "eligible_genres": [
+        "EDM"
+      ],
+      "mbid": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+      "deezer_id": 525643,
+      "wiki_slug": "Skrillex"
+    },
+    {
+      "id": "f80daa20-046d-5183-815d-f1bf7b24134d",
+      "name": "Marshmello",
+      "primary_genre": "EDM",
+      "eligible_genres": [
+        "EDM"
+      ],
+      "mbid": "301b45a4-b8b9-410e-8344-4b4eaf96691a",
+      "deezer_id": 7890702,
+      "wiki_slug": "Marshmello"
+    },
+    {
+      "id": "fcb5843b-59be-52fc-857b-94030357ddda",
+      "name": "Tiësto",
+      "primary_genre": "EDM",
+      "eligible_genres": [
+        "EDM"
+      ],
+      "mbid": "aabb1d9f-be12-45b3-a84d-a1fc3e8181fd",
+      "deezer_id": 434,
+      "wiki_slug": "Tiësto"
+    },
+    {
+      "id": "4a08b970-9940-5d10-947b-5f53ea1590bb",
+      "name": "Fred Again",
+      "primary_genre": "EDM",
+      "eligible_genres": [
+        "EDM"
+      ],
+      "mbid": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+      "deezer_id": 76053262,
+      "wiki_slug": "Fred_Again"
+    },
+    {
+      "id": "4aeba8c8-3cc1-510c-a349-66c23cc4859f",
+      "name": "Barry Can't Swim",
+      "primary_genre": "EDM",
+      "eligible_genres": [
+        "EDM"
+      ],
+      "mbid": "7dcf3b98-701a-4309-a90c-eb4179b96ea9",
+      "deezer_id": 110278032,
+      "wiki_slug": "Barry_Can't_Swim"
+    },
+    {
+      "id": "bda6aa65-d726-5f89-8efb-0178406d4355",
+      "name": "Peggy Gou",
+      "primary_genre": "EDM",
+      "eligible_genres": [
+        "EDM"
+      ],
+      "mbid": "4c41d78d-9dd5-430d-81ea-286052158293",
+      "deezer_id": 9549148,
+      "wiki_slug": "Peggy_Gou"
+    },
+    {
+      "id": "c633386d-1818-5edb-907e-bd45400a745d",
+      "name": "Porter Robinson",
+      "primary_genre": "EDM",
+      "eligible_genres": [
+        "EDM"
+      ],
+      "mbid": "4ae36ade-1798-48c4-b06b-cc68b7d3d83f",
+      "deezer_id": 864274,
+      "wiki_slug": "Porter_Robinson"
+    },
+    {
+      "id": "374263bf-c80a-5de6-8cc5-93447dd7fa90",
+      "name": "Madeon",
+      "primary_genre": "EDM",
+      "eligible_genres": [
+        "EDM"
+      ],
+      "mbid": "fa1de503-aba7-41fa-a1ed-371b3e87a717",
+      "deezer_id": 1517560,
+      "wiki_slug": "Madeon"
+    },
+    {
+      "id": "59365049-f5b0-5a1f-98ce-5438ae57afa8",
+      "name": "Radiohead",
+      "primary_genre": "ALT",
+      "eligible_genres": [
+        "ALT"
+      ],
+      "mbid": "a74b1b7f-71a5-4011-9441-d0b5e4122711",
+      "deezer_id": 399,
+      "wiki_slug": "Radiohead"
+    },
+    {
+      "id": "a4a9b6a7-10ec-5b7e-8f79-a546a907aa18",
+      "name": "Arctic Monkeys",
+      "primary_genre": "ALT",
+      "eligible_genres": [
+        "ALT"
+      ],
+      "mbid": "ada7a83c-e3e1-40f1-93f9-3e73dbc9298a",
+      "deezer_id": 1182,
+      "wiki_slug": "Arctic_Monkeys"
+    },
+    {
+      "id": "970c4416-f684-5778-9cdd-79d03118466d",
+      "name": "Tame Impala",
+      "primary_genre": "ALT",
+      "eligible_genres": [
+        "ALT"
+      ],
+      "mbid": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+      "deezer_id": 134790,
+      "wiki_slug": "Tame_Impala"
+    },
+    {
+      "id": "5a613b9d-fc3f-53bc-8997-4e25ac258379",
+      "name": "Lana Del Rey",
+      "primary_genre": "ALT",
+      "eligible_genres": [
+        "ALT"
+      ],
+      "mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
+      "deezer_id": 1424821,
+      "wiki_slug": "Lana_Del_Rey"
+    },
+    {
+      "id": "55b08499-77e2-5b96-8373-089fe837f068",
+      "name": "The Strokes",
+      "primary_genre": "ALT",
+      "eligible_genres": [
+        "ALT"
+      ],
+      "mbid": "f181961b-20f7-459e-89de-920ef03c7ed0",
+      "deezer_id": 569,
+      "wiki_slug": "The_Strokes"
+    },
+    {
+      "id": "0a6458c5-1fad-519a-9adb-bbcde4f5e278",
+      "name": "Japanese Breakfast",
+      "primary_genre": "ALT",
+      "eligible_genres": [
+        "ALT"
+      ],
+      "mbid": "8c529495-91f5-4e2f-b71b-adcb66878d04",
+      "deezer_id": 9541274,
+      "wiki_slug": "Japanese_Breakfast"
+    },
+    {
+      "id": "913d8aae-dfa0-55bd-94e6-d8f7358e5354",
+      "name": "Wet Leg",
+      "primary_genre": "ALT",
+      "eligible_genres": [
+        "ALT"
+      ],
+      "mbid": "90744b3e-363a-458e-8da1-e3e392a489c4",
+      "deezer_id": 134334152,
+      "wiki_slug": "Wet_Leg"
+    },
+    {
+      "id": "c2f396fd-1ddc-57f6-be09-9d53c2ec7a38",
+      "name": "Alvvays",
+      "primary_genre": "ALT",
+      "eligible_genres": [
+        "ALT"
+      ],
+      "mbid": "99450990-b24e-4132-bb68-235f8c3e2564",
+      "deezer_id": 5298885,
+      "wiki_slug": "Alvvays"
+    },
+    {
+      "id": "55b5e8e9-c9fc-55c8-9d6c-95ba47e587a3",
+      "name": "Soccer Mommy",
+      "primary_genre": "ALT",
+      "eligible_genres": [
+        "ALT"
+      ],
+      "mbid": "84803b1d-dcb3-490d-9af5-debbba64a011",
+      "deezer_id": 10758284,
+      "wiki_slug": "Soccer_Mommy"
+    },
+    {
+      "id": "30d72d9e-9d67-50f4-a6dc-3e8091234c65",
+      "name": "Snail Mail",
+      "primary_genre": "ALT",
+      "eligible_genres": [
+        "ALT"
+      ],
+      "mbid": "86cd4d38-857c-42bd-a5da-9acedcab1e01",
+      "deezer_id": 5211099,
+      "wiki_slug": "Snail_Mail_(musician)"
+    },
+    {
+      "id": "779d33b8-b740-50f2-b70f-ec2f88bf1e03",
+      "name": "BTS",
+      "primary_genre": "KPOP",
+      "eligible_genres": [
+        "KPOP"
+      ],
+      "mbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
+      "deezer_id": 6982223,
+      "wiki_slug": "BTS"
+    },
+    {
+      "id": "0932e044-039f-5dd9-b7a0-26b536699bda",
+      "name": "Blackpink",
+      "primary_genre": "KPOP",
+      "eligible_genres": [
+        "KPOP"
+      ],
+      "mbid": "48646387-1664-4c9a-9139-9bfd091b823c",
+      "deezer_id": 10803980,
+      "wiki_slug": "Blackpink"
+    },
+    {
+      "id": "8a6d87d7-de5d-5e44-8f4b-2e241ef05c8a",
+      "name": "Twice",
+      "primary_genre": "KPOP",
+      "eligible_genres": [
+        "KPOP"
+      ],
+      "mbid": "8da127cc-c432-418f-b356-ef36210d82ac",
+      "deezer_id": 161553,
+      "wiki_slug": "Twice"
+    },
+    {
+      "id": "e3056f28-90ce-5547-a185-b82a87b07af7",
+      "name": "Stray Kids",
+      "primary_genre": "KPOP",
+      "eligible_genres": [
+        "KPOP"
+      ],
+      "mbid": "142b343d-bf5a-428c-a64f-6d1a7566bbe9",
+      "deezer_id": 13923487,
+      "wiki_slug": "Stray_Kids"
+    },
+    {
+      "id": "38080d34-8022-5160-b17c-b4aa1f2828e7",
+      "name": "Seventeen",
+      "primary_genre": "KPOP",
+      "eligible_genres": [
+        "KPOP"
+      ],
+      "mbid": "e04d239e-9fa8-49b3-b9b7-9e439c3cb1d1",
+      "deezer_id": 240582,
+      "wiki_slug": "Seventeen_(South_Korean_band)"
+    },
+    {
+      "id": "c62825f0-f755-5ac0-98d4-b5b4a0fa99a4",
+      "name": "Aespa",
+      "primary_genre": "KPOP",
+      "eligible_genres": [
+        "KPOP"
+      ],
+      "mbid": "b51c672b-85e0-48fe-8648-470a2422229f",
+      "deezer_id": 113547672,
+      "wiki_slug": "Aespa"
+    },
+    {
+      "id": "3910cb83-bb9e-5f73-8f16-bb32f593ed47",
+      "name": "Le Sserafim",
+      "primary_genre": "KPOP",
+      "eligible_genres": [
+        "KPOP"
+      ],
+      "mbid": "1ee37742-1e3d-4e61-84d2-bc85f4c1459a",
+      "deezer_id": 168158797,
+      "wiki_slug": "Le_Sserafim"
+    },
+    {
+      "id": "9b0edb6f-ae63-5e15-9fa1-f4e9a141976e",
+      "name": "Kiss of Life",
+      "primary_genre": "KPOP",
+      "eligible_genres": [
+        "KPOP"
+      ],
+      "mbid": "cbe629e3-fbbd-4071-9e12-4c5074c2231b",
+      "deezer_id": 6389700,
+      "wiki_slug": "Kiss_of_Life_(group)"
+    },
+    {
+      "id": "6e6481cb-1149-5bf3-9b46-b2675ab8a798",
+      "name": "Billlie",
+      "primary_genre": "KPOP",
+      "eligible_genres": [
+        "KPOP"
+      ],
+      "mbid": "3bd894b2-ec26-4ca0-b6cf-b5e66ead1f2e",
+      "deezer_id": 150971252,
+      "wiki_slug": "Billlie"
+    },
+    {
+      "id": "2546b023-da04-5662-86f6-4206891dc006",
+      "name": "Dreamcatcher",
+      "primary_genre": "KPOP",
+      "eligible_genres": [
+        "KPOP"
+      ],
+      "mbid": "a97f393a-13a7-4645-8bba-f10bd22d7228",
+      "deezer_id": 15219,
+      "wiki_slug": "Dreamcatcher_(group)"
+    },
+    {
+      "id": "17741396-6dae-5444-abd8-4c85b74cf720",
+      "name": "Burna Boy",
+      "primary_genre": "WLD",
+      "eligible_genres": [
+        "WLD"
+      ],
+      "mbid": "78a19169-ac75-4868-b504-7e2e073118e0",
+      "deezer_id": 4338602,
+      "wiki_slug": "Burna_Boy"
+    },
+    {
+      "id": "b6be322d-54d5-5871-8282-dc735cf4c366",
+      "name": "Wizkid",
+      "primary_genre": "WLD",
+      "eligible_genres": [
+        "WLD"
+      ],
+      "mbid": "efc5d365-a448-4e2f-9b5f-4a7c84be725c",
+      "deezer_id": 3933641,
+      "wiki_slug": "Wizkid"
+    },
+    {
+      "id": "a61f5db1-90e4-581c-b853-3699323a8bec",
+      "name": "Davido",
+      "primary_genre": "WLD",
+      "eligible_genres": [
+        "WLD"
+      ],
+      "mbid": "a9ae7d4b-10f0-4da8-8b8c-21722a074a54",
+      "deezer_id": 125372,
+      "wiki_slug": "Davido"
+    },
+    {
+      "id": "1bb248b2-3c12-50a3-8f15-d5ff2a06d528",
+      "name": "Tems",
+      "primary_genre": "WLD",
+      "eligible_genres": [
+        "WLD"
+      ],
+      "mbid": "5b2a8faa-ffee-4706-a1a8-58f109bc8ca2",
+      "deezer_id": 13905711,
+      "wiki_slug": "Tems"
+    },
+    {
+      "id": "15df642a-2aab-5896-8f24-3115f88bf0be",
+      "name": "Angélique Kidjo",
+      "primary_genre": "WLD",
+      "eligible_genres": [
+        "WLD"
+      ],
+      "mbid": "80fe34d0-6b4f-4ccd-81c3-281ab37f0451",
+      "deezer_id": 6165,
+      "wiki_slug": "Angélique_Kidjo"
+    },
+    {
+      "id": "364ecf37-beda-57d9-874c-45c212db8a31",
+      "name": "Tinariwen",
+      "primary_genre": "WLD",
+      "eligible_genres": [
+        "WLD"
+      ],
+      "mbid": "5c98fc12-be83-4246-ae5b-2184192913b9",
+      "deezer_id": 8209,
+      "wiki_slug": "Tinariwen"
+    },
+    {
+      "id": "16b1cf89-3f81-5da2-ac1f-5d96a56694f1",
+      "name": "Mdou Moctar",
+      "primary_genre": "WLD",
+      "eligible_genres": [
+        "WLD"
+      ],
+      "mbid": "d85defaf-b82e-48be-beb5-2672099e392e",
+      "deezer_id": 3787071,
+      "wiki_slug": "Mdou_Moctar"
+    },
+    {
+      "id": "b7dd5f91-4b99-5e2e-8e9b-c94afb9c80f0",
+      "name": "Arooj Aftab",
+      "primary_genre": "WLD",
+      "eligible_genres": [
+        "WLD"
+      ],
+      "mbid": "12d0b276-b102-4779-ac35-6939c584d9da",
+      "deezer_id": 4881338,
+      "wiki_slug": "Arooj_Aftab"
+    },
+    {
+      "id": "6b0a51a1-0a7d-5086-8bf1-9e531d283e4e",
+      "name": "Fatoumata Diawara",
+      "primary_genre": "WLD",
+      "eligible_genres": [
+        "WLD"
+      ],
+      "mbid": "6f5064bb-7dbb-4a44-bac5-04c467394817",
+      "deezer_id": 390174,
+      "wiki_slug": "Fatoumata_Diawara"
+    },
+    {
+      "id": "a3220407-a76d-5861-a95e-b95dfcbfd0d6",
+      "name": "Seun Kuti",
+      "primary_genre": "WLD",
+      "eligible_genres": [
+        "WLD"
+      ],
+      "mbid": "02e5d1fe-db84-450d-b58f-b4f5a34a7a35",
+      "deezer_id": 71049,
+      "wiki_slug": "Seun_Kuti"
+    }
+  ],
+  "weekly_scores": [
+    {
+      "artist_id": "0f919894-4fce-569c-94d9-79cee883b256",
+      "week_start": "2026-12-14",
+      "apple_pts": 3,
+      "deezer_pts": 26.666667,
+      "release_pts": 0,
+      "wiki_pts": 4.4898,
+      "total_pts": 34.156467,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "8a0b992c-5e7e-53c3-bb25-467b2afd2593",
+      "week_start": "2026-12-14",
+      "apple_pts": 15,
+      "deezer_pts": 37.777778,
+      "release_pts": 0,
+      "wiki_pts": 6.9686,
+      "total_pts": 59.746378,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "4f57645b-a35c-5451-900e-cabd7c645c94",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 37.777778,
+      "release_pts": 0,
+      "wiki_pts": 10.365,
+      "total_pts": 48.142778,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "2f56f704-de22-5e03-b7db-ebecca07ad2a",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 26.666667,
+      "release_pts": 0,
+      "wiki_pts": 5.7636,
+      "total_pts": 32.430267,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "73f02035-234d-51e6-9b3d-64b1ee11d2a7",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 26.666667,
+      "release_pts": 0,
+      "wiki_pts": 4.2776,
+      "total_pts": 30.944267,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "ca68ff23-7475-5929-bd32-bff292244459",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 11.111111,
+      "release_pts": 0,
+      "wiki_pts": 2.3284,
+      "total_pts": 13.439511,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "f69c30ef-284e-54a8-9a64-eba836e444fa",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 6.666667,
+      "release_pts": 0,
+      "wiki_pts": 0.4904,
+      "total_pts": 7.157067,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "d656be57-018f-5b61-9879-3eb1965c4954",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 13.333333,
+      "release_pts": 0,
+      "wiki_pts": 0.3808,
+      "total_pts": 13.714133,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "5736502d-cc0d-54e8-b811-83e8942b709c",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 13.333333,
+      "release_pts": 0,
+      "wiki_pts": 6.842,
+      "total_pts": 20.175333,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "f4f2a13f-8cea-5b3b-aa64-ac134bcc7ea3",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 0.0,
+      "release_pts": 0,
+      "wiki_pts": 0.1142,
+      "total_pts": 0.1142,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "dcbd9ce2-6c01-5a1a-a95d-9de24453409c",
+      "week_start": "2026-12-14",
+      "apple_pts": 6,
+      "deezer_pts": 31.111111,
+      "release_pts": 0,
+      "wiki_pts": 16.9284,
+      "total_pts": 54.039511,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "70b888cb-1759-5c8c-ad4a-aa695329d971",
+      "week_start": "2026-12-14",
+      "apple_pts": 15,
+      "deezer_pts": 40.0,
+      "release_pts": 0,
+      "wiki_pts": 16.3948,
+      "total_pts": 71.3948,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "bf6dfdf4-a833-5ecf-a58e-8d782c4a4680",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 26.666667,
+      "release_pts": 0,
+      "wiki_pts": 11.7552,
+      "total_pts": 38.421867,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "7317765a-d65a-5a73-9b06-b858a93d56ec",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 31.111111,
+      "release_pts": 0,
+      "wiki_pts": 11.396,
+      "total_pts": 42.507111,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "5c1ea521-a3e9-54de-900c-6ce537bf18d0",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 26.666667,
+      "release_pts": 0,
+      "wiki_pts": 10.9494,
+      "total_pts": 37.616067,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "94da5cc0-eb3f-5efb-afd3-a1c08d44573a",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 17.777778,
+      "release_pts": 0,
+      "wiki_pts": 4.6152,
+      "total_pts": 22.392978,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "fefc256e-4494-5fd6-bd29-2f5eb5c8b883",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 8.888889,
+      "release_pts": 0,
+      "wiki_pts": 0.1598,
+      "total_pts": 9.048689,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "c677f395-6391-58a4-93a0-47cfaa65dfe2",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 8.888889,
+      "release_pts": 0,
+      "wiki_pts": 0.4066,
+      "total_pts": 9.295489,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "8a8ecf33-d9b9-51a5-9880-d2961134eb28",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 4.444444,
+      "release_pts": 0,
+      "wiki_pts": 0.9236,
+      "total_pts": 5.368044,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "35144b70-05c7-5f0e-9a06-e9f6d4de5710",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 4.444444,
+      "release_pts": 0,
+      "wiki_pts": 0.7022,
+      "total_pts": 5.146644,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "4d565705-c96b-5812-a0f2-1d4c73eec0a9",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 33.333333,
+      "release_pts": 0,
+      "wiki_pts": 6.831,
+      "total_pts": 40.164333,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "455a359c-9931-59b7-8a44-f06e563f3fc7",
+      "week_start": "2026-12-14",
+      "apple_pts": 3,
+      "deezer_pts": 40.0,
+      "release_pts": 0,
+      "wiki_pts": 5.8588,
+      "total_pts": 48.8588,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "a1031d3b-ee31-5c8f-9339-18e1ee0323fe",
+      "week_start": "2026-12-14",
+      "apple_pts": 6,
+      "deezer_pts": 26.666667,
+      "release_pts": 0,
+      "wiki_pts": 3.721,
+      "total_pts": 36.387667,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "8197a58c-4fd1-5314-9ff8-d017bfbc6e88",
+      "week_start": "2026-12-14",
+      "apple_pts": 3,
+      "deezer_pts": 22.222222,
+      "release_pts": 0,
+      "wiki_pts": 3.7958,
+      "total_pts": 29.018022,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "3e32c15a-ab62-5ad8-948e-bc2b19187dc7",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 33.333333,
+      "release_pts": 0,
+      "wiki_pts": 2.8226,
+      "total_pts": 36.155933,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "9cee09e4-aaad-55b4-845b-d3ecd57885b8",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 8.888889,
+      "release_pts": 0,
+      "wiki_pts": 0.9014,
+      "total_pts": 9.790289,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "9ef69d3b-f4bd-5cef-ae19-afd1ef906cac",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 6.666667,
+      "release_pts": 0,
+      "wiki_pts": 0.325,
+      "total_pts": 6.991667,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "a1393c0e-9993-503b-8607-ba9db5b01d13",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 8.888889,
+      "release_pts": 0,
+      "wiki_pts": 0.5798,
+      "total_pts": 9.468689,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "30ee971c-651d-5cea-911e-b5f8f347f21d",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 2.222222,
+      "release_pts": 0,
+      "wiki_pts": 0.3766,
+      "total_pts": 2.598822,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "d2ae3dca-1099-5e91-aa14-e9bc935d6c66",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 17.777778,
+      "release_pts": 0,
+      "wiki_pts": 0.754,
+      "total_pts": 18.531778,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "a89b54b6-97d7-5aa2-94f7-916abc5c57cc",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 15.555556,
+      "release_pts": 0,
+      "wiki_pts": 5.2126,
+      "total_pts": 20.768156,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "d20d0823-e0d2-54cf-bdd6-e1c3a6f92e27",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 24.444444,
+      "release_pts": 0,
+      "wiki_pts": 2.7372,
+      "total_pts": 27.181644,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "589b8c37-8cc6-57c6-a969-d653c033787a",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 33.333333,
+      "release_pts": 0,
+      "wiki_pts": 6.1262,
+      "total_pts": 39.459533,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "2239a016-217a-5293-91a0-0b494699ca6d",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 40.0,
+      "release_pts": 0,
+      "wiki_pts": 5.0272,
+      "total_pts": 45.0272,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "61d76217-83cf-5e3a-81cf-54b43846f1f2",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 33.333333,
+      "release_pts": 0,
+      "wiki_pts": 6.0022,
+      "total_pts": 39.335533,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "a74c13e4-2048-5744-bca6-1e15fc211092",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 8.888889,
+      "release_pts": 0,
+      "wiki_pts": 1.2458,
+      "total_pts": 10.134689,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "43b21afa-bd90-56b5-96a4-28e76406c5d9",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 15.555556,
+      "release_pts": 0,
+      "wiki_pts": 0.8234,
+      "total_pts": 16.378956,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "7e20dd8c-cdb6-5e84-92bf-188423519641",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 20.0,
+      "release_pts": 0,
+      "wiki_pts": 1.6594,
+      "total_pts": 21.6594,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "a00b6ddd-bd11-5695-a4e4-da85bcabefa8",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 8.888889,
+      "release_pts": 0,
+      "wiki_pts": 1.5006,
+      "total_pts": 10.389489,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "9bcfe91b-f999-55c8-a077-50de43cad2de",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 0.0,
+      "release_pts": 0,
+      "wiki_pts": 0.3874,
+      "total_pts": 0.3874,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "4011354e-0479-566b-be31-df8108f85d60",
+      "week_start": "2026-12-14",
+      "apple_pts": 6,
+      "deezer_pts": 35.555556,
+      "release_pts": 0,
+      "wiki_pts": 4.1268,
+      "total_pts": 45.682356,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "e95e21a6-49ae-5394-9414-19fda0649e11",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 33.333333,
+      "release_pts": 0,
+      "wiki_pts": 6.2402,
+      "total_pts": 39.573533,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "46e12993-b1d6-587a-b5fa-370df026ddf0",
+      "week_start": "2026-12-14",
+      "apple_pts": 6,
+      "deezer_pts": 24.444444,
+      "release_pts": 0,
+      "wiki_pts": 1.729,
+      "total_pts": 32.173444,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "fce72f01-157e-54c3-b788-1667fe37f050",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 33.333333,
+      "release_pts": 0,
+      "wiki_pts": 0.4984,
+      "total_pts": 33.831733,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "ed003f06-f5f1-55da-a674-d0ae7a39d6a1",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 26.666667,
+      "release_pts": 0,
+      "wiki_pts": 5.261,
+      "total_pts": 31.927667,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "604c9961-2dbc-568b-8919-ea3e8879fcfb",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 20.0,
+      "release_pts": 0,
+      "wiki_pts": 0.6442,
+      "total_pts": 20.6442,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "26034c06-9773-5700-9316-74bd34443efb",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 11.111111,
+      "release_pts": 0,
+      "wiki_pts": 0.4846,
+      "total_pts": 11.595711,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "cf41db1d-9570-52f3-82a5-f128b76db2ac",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 11.111111,
+      "release_pts": 0,
+      "wiki_pts": 0.2466,
+      "total_pts": 11.357711,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "19b34604-db34-52dc-a449-7884b7794e9f",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 4.444444,
+      "release_pts": 0,
+      "wiki_pts": 0.1534,
+      "total_pts": 4.597844,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "bf7e1215-fe3b-5488-b675-92ac5dae8b06",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 0.0,
+      "release_pts": 0,
+      "wiki_pts": 0.0794,
+      "total_pts": 0.0794,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "4d67009c-1182-504f-8dae-2f578857a108",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 37.777778,
+      "release_pts": 0,
+      "wiki_pts": 14.7086,
+      "total_pts": 52.486378,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "b0ad1aa5-f368-5bf0-8181-1660637d1727",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 31.111111,
+      "release_pts": 0,
+      "wiki_pts": 1.1308,
+      "total_pts": 32.241911,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "5a4fe8f8-0857-5312-b4e4-e16b31e1725b",
+      "week_start": "2026-12-14",
+      "apple_pts": 10,
+      "deezer_pts": 28.888889,
+      "release_pts": 0,
+      "wiki_pts": 2.8946,
+      "total_pts": 41.783489,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "ed99bdf6-ec93-5c00-bb0e-bf309185d627",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 28.888889,
+      "release_pts": 0,
+      "wiki_pts": 3.8424,
+      "total_pts": 32.731289,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "b1cdf25d-4ece-5c5c-9264-5299f379ea32",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 26.666667,
+      "release_pts": 0,
+      "wiki_pts": 1.3156,
+      "total_pts": 27.982267,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "5dd8e3d8-7930-5705-871a-9cdb7e103e78",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 15.555556,
+      "release_pts": 0,
+      "wiki_pts": 2.583,
+      "total_pts": 18.138556,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "c0d4b8ba-0aad-5122-a236-7f8a16d665c2",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 17.777778,
+      "release_pts": 0,
+      "wiki_pts": 1.7486,
+      "total_pts": 19.526378,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "f2234e81-6363-5376-91a0-5fdf0b934b8b",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 0.0,
+      "release_pts": 0,
+      "wiki_pts": 0.0812,
+      "total_pts": 0.0812,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "5aafd60f-abce-5507-955f-e588966c68c4",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 8.888889,
+      "release_pts": 0,
+      "wiki_pts": 0.6032,
+      "total_pts": 9.492089,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "cedeb77a-7e84-5c7a-a23f-71f5755c07a7",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 4.444444,
+      "release_pts": 0,
+      "wiki_pts": 0.4464,
+      "total_pts": 4.890844,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "2847bbdd-f8c0-5dba-b75d-4446e7da20de",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 37.777778,
+      "release_pts": 0,
+      "wiki_pts": 1.5114,
+      "total_pts": 39.289178,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "7c03e3e8-4e1c-5ebe-8ced-b0b455059e48",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 37.777778,
+      "release_pts": 5,
+      "wiki_pts": 1.4582,
+      "total_pts": 44.235978,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "d1c35ac2-1587-5b64-850d-c4af43379308",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 22.222222,
+      "release_pts": 0,
+      "wiki_pts": 1.4166,
+      "total_pts": 23.638822,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "f80daa20-046d-5183-815d-f1bf7b24134d",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 22.222222,
+      "release_pts": 0,
+      "wiki_pts": 0.7404,
+      "total_pts": 22.962622,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "fcb5843b-59be-52fc-857b-94030357ddda",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 28.888889,
+      "release_pts": 0,
+      "wiki_pts": 0.7802,
+      "total_pts": 29.669089,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "4a08b970-9940-5d10-947b-5f53ea1590bb",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 17.777778,
+      "release_pts": 0,
+      "wiki_pts": 2.2422,
+      "total_pts": 20.019978,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "4aeba8c8-3cc1-510c-a349-66c23cc4859f",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 4.444444,
+      "release_pts": 0,
+      "wiki_pts": 0.1688,
+      "total_pts": 4.613244,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "bda6aa65-d726-5f89-8efb-0178406d4355",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 13.333333,
+      "release_pts": 0,
+      "wiki_pts": 0.5902,
+      "total_pts": 13.923533,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "c633386d-1818-5edb-907e-bd45400a745d",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 6.666667,
+      "release_pts": 0,
+      "wiki_pts": 0.642,
+      "total_pts": 7.308667,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "374263bf-c80a-5de6-8cc5-93447dd7fa90",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 8.888889,
+      "release_pts": 0,
+      "wiki_pts": 0.2128,
+      "total_pts": 9.101689,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "59365049-f5b0-5a1f-98ce-5438ae57afa8",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 33.333333,
+      "release_pts": 0,
+      "wiki_pts": 3.9198,
+      "total_pts": 37.253133,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "a4a9b6a7-10ec-5b7e-8f79-a546a907aa18",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 33.333333,
+      "release_pts": 0,
+      "wiki_pts": 2.1236,
+      "total_pts": 35.456933,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "970c4416-f684-5778-9cdd-79d03118466d",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 31.111111,
+      "release_pts": 0,
+      "wiki_pts": 4.6084,
+      "total_pts": 35.719511,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "5a613b9d-fc3f-53bc-8997-4e25ac258379",
+      "week_start": "2026-12-14",
+      "apple_pts": 3,
+      "deezer_pts": 33.333333,
+      "release_pts": 0,
+      "wiki_pts": 7.4858,
+      "total_pts": 43.819133,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "55b08499-77e2-5b96-8373-089fe837f068",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 24.444444,
+      "release_pts": 0,
+      "wiki_pts": 2.3146,
+      "total_pts": 26.759044,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "0a6458c5-1fad-519a-9adb-bbcde4f5e278",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 11.111111,
+      "release_pts": 0,
+      "wiki_pts": 0.4234,
+      "total_pts": 11.534511,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "913d8aae-dfa0-55bd-94e6-d8f7358e5354",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 17.777778,
+      "release_pts": 0,
+      "wiki_pts": 1.1722,
+      "total_pts": 18.949978,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "c2f396fd-1ddc-57f6-be09-9d53c2ec7a38",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 8.888889,
+      "release_pts": 0,
+      "wiki_pts": 0.4094,
+      "total_pts": 9.298289,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "55b5e8e9-c9fc-55c8-9d6c-95ba47e587a3",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 6.666667,
+      "release_pts": 0,
+      "wiki_pts": 0.1604,
+      "total_pts": 6.827067,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "30d72d9e-9d67-50f4-a6dc-3e8091234c65",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 0.0,
+      "release_pts": 0,
+      "wiki_pts": 0.4332,
+      "total_pts": 0.4332,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "779d33b8-b740-50f2-b70f-ec2f88bf1e03",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 40.0,
+      "release_pts": 0,
+      "wiki_pts": 9.4834,
+      "total_pts": 49.4834,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "0932e044-039f-5dd9-b7a0-26b536699bda",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 33.333333,
+      "release_pts": 0,
+      "wiki_pts": 3.6322,
+      "total_pts": 36.965533,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "8a6d87d7-de5d-5e44-8f4b-2e241ef05c8a",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 24.444444,
+      "release_pts": 0,
+      "wiki_pts": 1.5578,
+      "total_pts": 26.002244,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "e3056f28-90ce-5547-a185-b82a87b07af7",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 31.111111,
+      "release_pts": 0,
+      "wiki_pts": 2.325,
+      "total_pts": 33.436111,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "38080d34-8022-5160-b17c-b4aa1f2828e7",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 17.777778,
+      "release_pts": 0,
+      "wiki_pts": 0.9684,
+      "total_pts": 18.746178,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "c62825f0-f755-5ac0-98d4-b5b4a0fa99a4",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 22.222222,
+      "release_pts": 0,
+      "wiki_pts": 1.599,
+      "total_pts": 23.821222,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "3910cb83-bb9e-5f73-8f16-bb32f593ed47",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 17.777778,
+      "release_pts": 0,
+      "wiki_pts": 1.8042,
+      "total_pts": 19.581978,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "9b0edb6f-ae63-5e15-9fa1-f4e9a141976e",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 6.666667,
+      "release_pts": 0,
+      "wiki_pts": 0.266,
+      "total_pts": 6.932667,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "6e6481cb-1149-5bf3-9b46-b2675ab8a798",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 0.0,
+      "release_pts": 0,
+      "wiki_pts": 0.1604,
+      "total_pts": 0.1604,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "2546b023-da04-5662-86f6-4206891dc006",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 6.666667,
+      "release_pts": 0,
+      "wiki_pts": 0.1878,
+      "total_pts": 6.854467,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "17741396-6dae-5444-abd8-4c85b74cf720",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 40.0,
+      "release_pts": 0,
+      "wiki_pts": 1.0368,
+      "total_pts": 41.0368,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "b6be322d-54d5-5871-8282-dc735cf4c366",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 31.111111,
+      "release_pts": 0,
+      "wiki_pts": 0.7128,
+      "total_pts": 31.823911,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "a61f5db1-90e4-581c-b853-3699323a8bec",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 31.111111,
+      "release_pts": 0,
+      "wiki_pts": 0.8522,
+      "total_pts": 31.963311,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "1bb248b2-3c12-50a3-8f15-d5ff2a06d528",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 31.111111,
+      "release_pts": 0,
+      "wiki_pts": 0.8832,
+      "total_pts": 31.994311,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "15df642a-2aab-5896-8f24-3115f88bf0be",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 15.555556,
+      "release_pts": 0,
+      "wiki_pts": 0.402,
+      "total_pts": 15.957556,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "364ecf37-beda-57d9-874c-45c212db8a31",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 11.111111,
+      "release_pts": 0,
+      "wiki_pts": 0.7486,
+      "total_pts": 11.859711,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "16b1cf89-3f81-5da2-ac1f-5d96a56694f1",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 4.444444,
+      "release_pts": 0,
+      "wiki_pts": 0.2556,
+      "total_pts": 4.700044,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "b7dd5f91-4b99-5e2e-8e9b-c94afb9c80f0",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 11.111111,
+      "release_pts": 0,
+      "wiki_pts": 0.1206,
+      "total_pts": 11.231711,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "6b0a51a1-0a7d-5086-8bf1-9e531d283e4e",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 22.222222,
+      "release_pts": 0,
+      "wiki_pts": 0.104,
+      "total_pts": 22.326222,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    },
+    {
+      "artist_id": "a3220407-a76d-5861-a95e-b95dfcbfd0d6",
+      "week_start": "2026-12-14",
+      "apple_pts": 0,
+      "deezer_pts": 2.222222,
+      "release_pts": 0,
+      "wiki_pts": 0.1446,
+      "total_pts": 2.366822,
+      "status": "provisional",
+      "scoring_version": "v2.1"
+    }
+  ]
+}

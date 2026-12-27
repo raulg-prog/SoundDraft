@@ -1,0 +1,3 @@
+liblistenbrainz==0.7.0
+musicbrainzngs==0.7.1
+requests==2.34.2

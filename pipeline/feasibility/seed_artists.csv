@@ -1,0 +1,101 @@
+genre,artist,cohort,enwiki_candidate
+RAP,Kendrick Lamar,established,Kendrick_Lamar
+RAP,Drake,established,Drake_(musician)
+RAP,Eminem,established,Eminem
+RAP,Travis Scott,established,Travis_Scott
+RAP,Nicki Minaj,established,Nicki_Minaj
+RAP,Denzel Curry,comparison,Denzel_Curry
+RAP,Little Simz,comparison,Little_Simz
+RAP,JID,comparison,JID
+RAP,Doechii,comparison,Doechii
+RAP,Saba,comparison,Saba_(rapper)
+POP,Taylor Swift,established,Taylor_Swift
+POP,Ariana Grande,established,Ariana_Grande
+POP,Dua Lipa,established,Dua_Lipa
+POP,Billie Eilish,established,Billie_Eilish
+POP,Lady Gaga,established,Lady_Gaga
+POP,Carly Rae Jepsen,comparison,Carly_Rae_Jepsen
+POP,Griff,comparison,Griff_(singer)
+POP,Maisie Peters,comparison,Maisie_Peters
+POP,Rina Sawayama,comparison,Rina_Sawayama
+POP,Holly Humberstone,comparison,Holly_Humberstone
+RNB,Beyoncé,established,Beyoncé
+RNB,The Weeknd,established,The_Weeknd
+RNB,SZA,established,SZA
+RNB,Frank Ocean,established,Frank_Ocean
+RNB,Usher,established,Usher_(musician)
+RNB,Victoria Monét,comparison,Victoria_Monét
+RNB,Ravyn Lenae,comparison,Ravyn_Lenae
+RNB,Cleo Sol,comparison,Cleo_Sol
+RNB,Muni Long,comparison,Muni_Long
+RNB,Leon Bridges,comparison,Leon_Bridges
+RCK,Metallica,established,Metallica
+RCK,Foo Fighters,established,Foo_Fighters
+RCK,Linkin Park,established,Linkin_Park
+RCK,Queen,established,Queen_(band)
+RCK,AC/DC,established,AC/DC
+RCK,Turnstile,comparison,Turnstile_(band)
+RCK,Spiritbox,comparison,Spiritbox
+RCK,Sleep Token,comparison,Sleep_Token
+RCK,The Warning,comparison,The_Warning_(band)
+RCK,Mammoth WVH,comparison,Mammoth_(band)
+LAT,Bad Bunny,established,Bad_Bunny
+LAT,Shakira,established,Shakira
+LAT,Karol G,established,Karol_G
+LAT,J Balvin,established,J_Balvin
+LAT,Rosalía,established,Rosalía
+LAT,Rauw Alejandro,comparison,Rauw_Alejandro
+LAT,Young Miko,comparison,Young_Miko
+LAT,Natalia Lafourcade,comparison,Natalia_Lafourcade
+LAT,Nathy Peluso,comparison,Nathy_Peluso
+LAT,Villano Antillano,comparison,Villano_Antillano
+CTY,Dolly Parton,established,Dolly_Parton
+CTY,Luke Combs,established,Luke_Combs
+CTY,Morgan Wallen,established,Morgan_Wallen
+CTY,Carrie Underwood,established,Carrie_Underwood
+CTY,Chris Stapleton,established,Chris_Stapleton
+CTY,Megan Moroney,comparison,Megan_Moroney
+CTY,Zach Top,comparison,Zach_Top
+CTY,Hailey Whitters,comparison,Hailey_Whitters
+CTY,Sierra Ferrell,comparison,Sierra_Ferrell
+CTY,Charley Crockett,comparison,Charley_Crockett
+EDM,Calvin Harris,established,Calvin_Harris
+EDM,David Guetta,established,David_Guetta
+EDM,Skrillex,established,Skrillex
+EDM,Marshmello,established,Marshmello
+EDM,Tiësto,established,Tiësto
+EDM,Fred Again,comparison,Fred_Again
+EDM,Barry Can't Swim,comparison,Barry_Can't_Swim
+EDM,Peggy Gou,comparison,Peggy_Gou
+EDM,Porter Robinson,comparison,Porter_Robinson
+EDM,Madeon,comparison,Madeon
+ALT,Radiohead,established,Radiohead
+ALT,Arctic Monkeys,established,Arctic_Monkeys
+ALT,Tame Impala,established,Tame_Impala
+ALT,Lana Del Rey,established,Lana_Del_Rey
+ALT,The Strokes,established,The_Strokes
+ALT,Japanese Breakfast,comparison,Japanese_Breakfast
+ALT,Wet Leg,comparison,Wet_Leg
+ALT,Alvvays,comparison,Alvvays
+ALT,Soccer Mommy,comparison,Soccer_Mommy
+ALT,Snail Mail,comparison,Snail_Mail_(musician)
+KPOP,BTS,established,BTS
+KPOP,Blackpink,established,Blackpink
+KPOP,Twice,established,Twice
+KPOP,Stray Kids,established,Stray_Kids
+KPOP,Seventeen,established,Seventeen_(South_Korean_band)
+KPOP,Aespa,comparison,Aespa
+KPOP,Le Sserafim,comparison,Le_Sserafim
+KPOP,Kiss of Life,comparison,Kiss_of_Life_(group)
+KPOP,Billlie,comparison,Billlie
+KPOP,Dreamcatcher,comparison,Dreamcatcher_(group)
+WLD,Burna Boy,established,Burna_Boy
+WLD,Wizkid,established,Wizkid
+WLD,Davido,established,Davido
+WLD,Tems,established,Tems
+WLD,Angélique Kidjo,established,Angélique_Kidjo
+WLD,Tinariwen,comparison,Tinariwen
+WLD,Mdou Moctar,comparison,Mdou_Moctar
+WLD,Arooj Aftab,comparison,Arooj_Aftab
+WLD,Fatoumata Diawara,comparison,Fatoumata_Diawara
+WLD,Seun Kuti,comparison,Seun_Kuti

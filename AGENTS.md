@@ -1,4 +1,4 @@
-﻿# AGENTS.md — SoundDraft
+# AGENTS.md — SoundDraft
 
 ## Project Overview
 SoundDraft is a free-to-play, $0-budget Fantasy Music League web app (mobile-first PWA, later expandable to iOS/Android). Players manage fictional record labels, draft real artists across genre positions, and compete in weekly head-to-head matchups based on mainstream music chart activity, fan growth, releases, and public interest.
@@ -23,5 +23,12 @@ Full product rules and scoring specs live in `docs/SPEC.md`.
 
 *Rule:* Never modify files outside your assigned directories without explicit user approval.
 
-## Current Phase: Phase 0 v2 (Mainstream Chart & Deezer Feasibility)
-Do **NOT** scaffold `web/` yet. Validate Apple Music RSS + Deezer API coverage and scoring balance across our existing 100-artist seed list first.
+## Current Phase: Phase 1 & 2 (Schema & Shared Types)
+Build the Supabase schema and shared frontend contracts. Leave web/ untouched until requested.
+
+## Locked Scoring v2.1
+- Apple Music US Top 100 songs and albums, highest placement only across both feeds. Ranks 1–10 earn 15 points, 11–25 earn 10, 26–50 earn 6 and 51–100 earn 3. Maximum 15.
+- Deezer awards up to 40 points. Within each genre, award 20 times the fan-count percentile plus 20 times the percentile of mean top-five track rank, using fractional percentiles and average tied ranks.
+- MusicBrainz awards 5 per single, 10 per EP and 20 per album, deduplicated by release group per artist.
+- Wikimedia awards 1 point per 5,000 weekly pageviews, prorated and capped at 20.
+- Sum all four components. Missing components leave the total unknown. This version supersedes earlier experimental scoring in docs/SPEC.md.
