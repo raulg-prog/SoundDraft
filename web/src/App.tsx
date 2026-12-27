@@ -321,7 +321,7 @@ export default function App() {
       ...prev,
       roster: optimizeTeamLineup(prev.roster, USER_ID),
     }));
-    showToast("Lineup optimized for max v2.1 points!");
+    showToast("Lineup optimized for max v2.2 points!");
   };
 
   const handleTabChange = (tab: NavTab) => {

@@ -124,6 +124,7 @@ export const COMPONENT_COLORS = {
   apple: { text: "text-rose-400", bg: "bg-rose-400", border: "border-rose-400/25", soft: "bg-rose-400/12", hex: "#fb7185" },
   deezer: { text: "text-violet-400", bg: "bg-violet-400", border: "border-violet-400/25", soft: "bg-violet-400/12", hex: "#a78bfa" },
   release: { text: "text-emerald-400", bg: "bg-emerald-400", border: "border-emerald-400/25", soft: "bg-emerald-400/12", hex: "#34d399" },
+  youtube: { text: "text-amber-400", bg: "bg-amber-400", border: "border-amber-400/25", soft: "bg-amber-400/12", hex: "#fbbf24" },
   wiki: { text: "text-sky-400", bg: "bg-sky-400", border: "border-sky-400/25", soft: "bg-sky-400/12", hex: "#38bdf8" },
 } as const;
 

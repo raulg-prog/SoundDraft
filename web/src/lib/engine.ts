@@ -277,6 +277,7 @@ export interface TeamScoreSummary {
   apple: number | null;
   deezer: number | null;
   release: number | null;
+  youtube: number | null;
   wiki: number | null;
   benchSubtotal: number;
   benchUnknownCount: number;
@@ -295,6 +296,8 @@ export function summarizeTeamScore(roster: Roster[], userId: string): TeamScoreS
   let deezerUnknown = false;
   let releaseSum = 0;
   let releaseUnknown = false;
+  let youtubeSum = 0;
+  let youtubeUnknown = false;
   let wikiSum = 0;
   let wikiUnknown = false;
 
@@ -319,6 +322,9 @@ export function summarizeTeamScore(roster: Roster[], userId: string): TeamScoreS
     if (!sc || sc.release_pts === null) releaseUnknown = true;
     else releaseSum += sc.release_pts;
 
+    if (!sc || sc.youtube_pts === null) youtubeUnknown = true;
+    else youtubeSum += sc.youtube_pts;
+
     if (!sc || sc.wiki_pts === null) wikiUnknown = true;
     else wikiSum += sc.wiki_pts;
   }
@@ -341,6 +347,7 @@ export function summarizeTeamScore(roster: Roster[], userId: string): TeamScoreS
     apple: appleUnknown ? null : appleSum,
     deezer: deezerUnknown ? null : deezerSum,
     release: releaseUnknown ? null : releaseSum,
+    youtube: youtubeUnknown ? null : youtubeSum,
     wiki: wikiUnknown ? null : wikiSum,
     benchSubtotal,
     benchUnknownCount,

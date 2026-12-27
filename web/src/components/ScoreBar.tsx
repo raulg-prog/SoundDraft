@@ -4,8 +4,9 @@ interface ScoreBarProps {
   apple: number | null;
   deezer: number | null;
   release: number | null;
+  youtube: number | null;
   wiki: number | null;
-  /** Denominator for visual scaling; defaults to 75 (typical v2.1 ceiling without multiple releases). */
+  /** Denominator for visual scaling; defaults to 95 (v2.2 baseline ceiling without multi-release bonus). */
   maxScale?: number;
   height?: "sm" | "md" | "lg";
 }
@@ -14,8 +15,9 @@ export function ScoreBar({
   apple,
   deezer,
   release,
+  youtube,
   wiki,
-  maxScale = 75,
+  maxScale = 95,
   height = "sm",
 }: ScoreBarProps) {
   const hClass = height === "lg" ? "h-3" : height === "md" ? "h-2" : "h-1.5";
@@ -23,6 +25,7 @@ export function ScoreBar({
     { key: "apple", label: "Apple", value: apple ?? 0, color: COMPONENT_COLORS.apple.bg, missing: apple === null },
     { key: "deezer", label: "Deezer", value: deezer ?? 0, color: COMPONENT_COLORS.deezer.bg, missing: deezer === null },
     { key: "release", label: "Release", value: release ?? 0, color: COMPONENT_COLORS.release.bg, missing: release === null },
+    { key: "youtube", label: "YouTube", value: youtube ?? 0, color: COMPONENT_COLORS.youtube.bg, missing: youtube === null },
     { key: "wiki", label: "Wiki", value: wiki ?? 0, color: COMPONENT_COLORS.wiki.bg, missing: wiki === null },
   ];
 
@@ -33,7 +36,7 @@ export function ScoreBar({
     <div
       className={`flex w-full overflow-hidden rounded-full bg-white/[0.06] ${hClass}`}
       role="img"
-      aria-label="v2.1 score component breakdown"
+      aria-label="v2.2 score component breakdown"
     >
       {segments.map((seg) => {
         if (seg.missing || seg.value <= 0) return null;

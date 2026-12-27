@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import type { Roster } from "@shared/types";
+import { SCORING_VERSION, type Roster } from "@shared/types";
 import {
   ArrowLeftRight,
   Disc3,
@@ -189,8 +189,9 @@ export function RosterView({
                   apple={sc?.apple_pts ?? null}
                   deezer={sc?.deezer_pts ?? null}
                   release={sc?.release_pts ?? null}
+                  youtube={sc?.youtube_pts ?? null}
                   wiki={sc?.wiki_pts ?? null}
-                  maxScale={75}
+                  maxScale={95}
                 />
               </div>
             </div>
@@ -202,7 +203,7 @@ export function RosterView({
         </div>
 
         {/* Component Scores */}
-        <div className="hidden lg:grid grid-cols-4 gap-3 text-right font-mono text-xs tabular-nums">
+        <div className="hidden lg:grid grid-cols-5 gap-3 text-right font-mono text-xs tabular-nums">
           <div>
             <div className="text-[9px] uppercase text-zinc-600">Apple</div>
             <div className="text-rose-300/90">{artist ? formatPts(sc?.apple_pts) : "—"}</div>
@@ -216,6 +217,10 @@ export function RosterView({
             <div className={(sc?.release_pts ?? 0) > 0 ? "text-emerald-300 font-bold" : "text-zinc-500"}>
               {artist ? formatPts(sc?.release_pts) : "—"}
             </div>
+          </div>
+          <div>
+            <div className="text-[9px] uppercase text-zinc-600">YT</div>
+            <div className="text-amber-300/90">{artist ? formatPts(sc?.youtube_pts) : "—"}</div>
           </div>
           <div>
             <div className="text-[9px] uppercase text-zinc-600">Wiki</div>
@@ -340,12 +345,12 @@ export function RosterView({
                 <span className="text-sm text-zinc-400">
                   {summary.unknownCount > 0
                     ? `Incomplete (${summary.unknownCount} unknown)`
-                    : "pts · v2.1"}
+                    : `pts · ${SCORING_VERSION}`}
                 </span>
               </div>
             </div>
 
-            <div className="flex items-center gap-4 font-mono text-xs tabular-nums">
+            <div className="flex flex-wrap items-center gap-4 font-mono text-xs tabular-nums">
               <div className="text-right">
                 <div className="text-[10px] uppercase text-zinc-500">Apple</div>
                 <div className="font-bold text-rose-300">{formatPts(summary.apple)}</div>
@@ -357,6 +362,10 @@ export function RosterView({
               <div className="text-right">
                 <div className="text-[10px] uppercase text-zinc-500">Release</div>
                 <div className="font-bold text-emerald-300">{formatPts(summary.release)}</div>
+              </div>
+              <div className="text-right">
+                <div className="text-[10px] uppercase text-zinc-500">YouTube</div>
+                <div className="font-bold text-amber-300">{formatPts(summary.youtube)}</div>
               </div>
               <div className="text-right">
                 <div className="text-[10px] uppercase text-zinc-500">Wiki</div>

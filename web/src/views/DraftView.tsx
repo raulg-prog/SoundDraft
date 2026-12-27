@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import type { DraftPick, Genre, Roster } from "@shared/types";
+import { SCORING_VERSION, type DraftPick, type Genre, type Roster } from "@shared/types";
 import {
   ArrowDown,
   ArrowUp,
@@ -169,7 +169,7 @@ export function DraftView({
           <h1 className="text-2xl font-bold tracking-tight text-white">Mock Draft Room</h1>
           <p className="mt-1 text-sm text-zinc-400">
             Practice a live 9-round snake draft against 7 simulated CPU record labels using
-            real <span className="font-mono text-zinc-200">v2.1</span> artist scores.
+            real <span className="font-mono text-zinc-200">{SCORING_VERSION}</span> artist scores.
           </p>
         </div>
 
@@ -624,16 +624,18 @@ export function DraftView({
                             apple={sc?.apple_pts ?? null}
                             deezer={sc?.deezer_pts ?? null}
                             release={sc?.release_pts ?? null}
+                            youtube={sc?.youtube_pts ?? null}
                             wiki={sc?.wiki_pts ?? null}
-                            maxScale={75}
+                            maxScale={95}
                           />
                         </div>
                       </button>
 
-                      <div className="hidden sm:flex items-center gap-3 font-mono text-[11px] tabular-nums">
-                        <span className="text-rose-300/80 w-10 text-right">{formatPts(sc?.apple_pts, 0)}</span>
-                        <span className="text-violet-300/80 w-10 text-right">{formatPts(sc?.deezer_pts, 1)}</span>
-                        <span className="text-sky-300/80 w-10 text-right">{formatPts(sc?.wiki_pts, 1)}</span>
+                      <div className="hidden sm:flex items-center gap-2.5 font-mono text-[11px] tabular-nums">
+                        <span className="text-rose-300/80 w-9 text-right" title="Apple">{formatPts(sc?.apple_pts, 0)}</span>
+                        <span className="text-violet-300/80 w-9 text-right" title="Deezer">{formatPts(sc?.deezer_pts, 1)}</span>
+                        <span className="text-amber-300/80 w-9 text-right" title="YouTube">{formatPts(sc?.youtube_pts, 1)}</span>
+                        <span className="text-sky-300/80 w-9 text-right" title="Wiki">{formatPts(sc?.wiki_pts, 1)}</span>
                       </div>
 
                       <div className="w-16 text-right font-mono text-sm font-bold text-white tabular-nums">

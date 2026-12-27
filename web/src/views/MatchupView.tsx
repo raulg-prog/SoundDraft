@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import type { Roster } from "@shared/types";
+import { SCORING_VERSION, type Roster } from "@shared/types";
 import {
   ChevronDown,
   ChevronUp,
@@ -128,6 +128,12 @@ export function MatchupView({
       color: COMPONENT_COLORS.release,
     },
     {
+      label: "YouTube Views",
+      home: homeSummary.youtube,
+      away: awaySummary.youtube,
+      color: COMPONENT_COLORS.youtube,
+    },
+    {
       label: "Wikimedia Views",
       home: homeSummary.wiki,
       away: awaySummary.wiki,
@@ -141,7 +147,7 @@ export function MatchupView({
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <div className="text-xs font-semibold uppercase tracking-wider text-zinc-400">
-            Week 1 · Provisional v2.1 ({formatShortDate(SNAPSHOT.releases_and_views[0])}–
+            Week 1 · Provisional {SCORING_VERSION} ({formatShortDate(SNAPSHOT.releases_and_views[0])}–
             {formatShortDate(SNAPSHOT.releases_and_views[1])})
           </div>
           <h1 className="mt-1 text-2xl font-bold tracking-tight text-white">
@@ -271,7 +277,7 @@ export function MatchupView({
         </div>
 
         {/* Source-by-source mini breakdown */}
-        <div className="mt-5 grid grid-cols-2 gap-3 border-t border-white/[0.07] pt-5 lg:grid-cols-4">
+        <div className="mt-5 grid grid-cols-2 gap-3 border-t border-white/[0.07] pt-5 lg:grid-cols-5">
           {sourceComparisons.map((src) => {
             const h = src.home ?? 0;
             const a = src.away ?? 0;
@@ -358,8 +364,9 @@ export function MatchupView({
                             apple={hSc?.apple_pts ?? null}
                             deezer={hSc?.deezer_pts ?? null}
                             release={hSc?.release_pts ?? null}
+                            youtube={hSc?.youtube_pts ?? null}
                             wiki={hSc?.wiki_pts ?? null}
-                            maxScale={75}
+                            maxScale={95}
                           />
                         </div>
                       </>
@@ -429,8 +436,9 @@ export function MatchupView({
                             apple={aSc?.apple_pts ?? null}
                             deezer={aSc?.deezer_pts ?? null}
                             release={aSc?.release_pts ?? null}
+                            youtube={aSc?.youtube_pts ?? null}
                             wiki={aSc?.wiki_pts ?? null}
-                            maxScale={75}
+                            maxScale={95}
                           />
                         </div>
                       </>

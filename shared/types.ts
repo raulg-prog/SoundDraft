@@ -3,7 +3,7 @@ export type Genre = typeof GENRES[number];
 export const CORE_SLOTS = ["RAP","POP","RNB","RCK","ALT_EDM"] as const;
 export const ROSTER_SLOTS = [...CORE_SLOTS,"FLEX","BN","BN","BN"] as const;
 export type RosterSlot = typeof ROSTER_SLOTS[number];
-export const SCORING_VERSION = "v2.1";
+export const SCORING_VERSION = "v2.2";
 export type UUID = string;
 export type ISODate = string;
 export type Timestamp = string;
@@ -15,6 +15,7 @@ export interface Artist {
   eligible_genres: Genre[];
   mbid: UUID | null;
   deezer_id: number | null;
+  youtube_channel_id: string | null;
   wiki_slug: string | null;
 }
 
@@ -24,6 +25,11 @@ export interface WeeklyScore {
   apple_pts: number | null;
   deezer_pts: number | null;
   release_pts: number | null;
+  youtube_pts: number | null;
+  youtube_views: number | null;
+  youtube_subscribers: number | null;
+  youtube_videos: number | null;
+  delta_views: number | null;
   wiki_pts: number | null;
   readonly total_pts: number | null;
   status: "provisional" | "final";
@@ -86,7 +92,7 @@ export interface Matchup {
 }
 
 export interface MockSeed {
-  snapshot: { charts_and_deezer: ISODate; releases_and_views: [ISODate, ISODate] };
+  snapshot: { youtube: ISODate | null; youtube_basis: "baseline" | "weekly"; charts_and_deezer: ISODate; releases_and_views: [ISODate, ISODate] };
   artists: Artist[];
   weekly_scores: WeeklyScore[];
 }

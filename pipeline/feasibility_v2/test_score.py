@@ -22,3 +22,29 @@ class TestPrototype(unittest.TestCase):
         )
         self.assertEqual(rows, build())
 
+    def test_youtube_total(self):
+        for r in build():
+            self.assertAlmostEqual(
+                r["total"],
+                r["apple"] + r["deezer"] + r["release"] + r["wiki"] + r["youtube_pts"],
+            )
+
+    def test_weekly_delta(self):
+        import tempfile
+        import json
+        from pathlib import Path
+        from score import youtube_metrics
+
+        with tempfile.TemporaryDirectory() as folder:
+            rows = [{"artist": n, "genre": "POP"} for n in ("a", "b")]
+            for day, values in [("01", [100, 50]), ("08", [101, 70])]:
+                path = Path(folder) / ("2026-12-" + day)
+                path.mkdir()
+                (path / "stats.json").write_text(
+                    json.dumps(
+                        {n: {"viewCount": v, "id": n} for n, v in zip("ab", values)}
+                    )
+                )
+                youtube_metrics(rows, Path(folder))
+                self.assertEqual(rows[0]["youtube_pts"], 20 if day == "01" else 0)
+            self.assertEqual(rows[1]["delta_views"], 20)

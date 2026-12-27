@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import type { Genre } from "@shared/types";
+import { SCORING_VERSION, type Genre } from "@shared/types";
 import {
   ArrowDown,
   ArrowUp,
@@ -21,7 +21,7 @@ import {
   type ArtistRecord,
 } from "@/lib/data";
 
-type SortKey = "total" | "apple" | "deezer" | "release" | "wiki" | "name";
+type SortKey = "total" | "apple" | "deezer" | "release" | "youtube" | "wiki" | "name";
 type OwnershipFilter = "all" | "free" | "rostered" | "mine";
 
 interface PlayersViewProps {
@@ -97,6 +97,9 @@ export function PlayersView({
         case "release":
           cmp = compareNullableNumber(a.score?.release_pts, b.score?.release_pts, sortDir);
           break;
+        case "youtube":
+          cmp = compareNullableNumber(a.score?.youtube_pts, b.score?.youtube_pts, sortDir);
+          break;
         case "wiki":
           cmp = compareNullableNumber(a.score?.wiki_pts, b.score?.wiki_pts, sortDir);
           break;
@@ -127,7 +130,7 @@ export function PlayersView({
           </h1>
           <p className="mt-1 text-sm text-zinc-400">
             Browse all 100 real artists across 10 genres scored with locked{" "}
-            <span className="font-mono text-zinc-200">v2.1</span> metrics. Click any artist
+            <span className="font-mono text-zinc-200">{SCORING_VERSION}</span> metrics. Click any artist
             for the full breakdown.
           </p>
         </div>
@@ -145,6 +148,10 @@ export function PlayersView({
           <span className="inline-flex items-center gap-1.5">
             <span className="h-2 w-2 rounded-full bg-emerald-400" />
             Release (5–20)
+          </span>
+          <span className="inline-flex items-center gap-1.5">
+            <span className="h-2 w-2 rounded-full bg-amber-400" />
+            YouTube (20)
           </span>
           <span className="inline-flex items-center gap-1.5">
             <span className="h-2 w-2 rounded-full bg-sky-400" />
@@ -294,7 +301,7 @@ export function PlayersView({
       {/* Data Table */}
       <div className="overflow-hidden rounded-2xl border border-white/[0.07] bg-[#111116]">
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[820px] border-collapse text-left">
+          <table className="w-full min-w-[940px] border-collapse text-left">
             <thead>
               <tr className="border-b border-white/[0.07] bg-white/[0.02] text-[11px] font-semibold uppercase tracking-wider text-zinc-400">
                 <th className="w-14 px-4 py-3 text-center">#</th>
@@ -340,6 +347,15 @@ export function PlayersView({
                 <th className="w-24 px-3 py-3 text-right">
                   <button
                     type="button"
+                    onClick={() => handleSort("youtube")}
+                    className="ml-auto inline-flex items-center gap-1 hover:text-amber-300"
+                  >
+                    YouTube {renderSortIcon("youtube")}
+                  </button>
+                </th>
+                <th className="w-24 px-3 py-3 text-right">
+                  <button
+                    type="button"
                     onClick={() => handleSort("wiki")}
                     className="ml-auto inline-flex items-center gap-1 hover:text-sky-300"
                   >
@@ -360,7 +376,7 @@ export function PlayersView({
             <tbody className="divide-y divide-white/[0.045] text-sm">
               {filteredArtists.length === 0 ? (
                 <tr>
-                  <td colSpan={10} className="px-6 py-12 text-center text-sm text-zinc-500">
+                  <td colSpan={11} className="px-6 py-12 text-center text-sm text-zinc-500">
                     No artists match your current filters.
                   </td>
                 </tr>
@@ -417,8 +433,9 @@ export function PlayersView({
                           apple={sc?.apple_pts ?? null}
                           deezer={sc?.deezer_pts ?? null}
                           release={sc?.release_pts ?? null}
+                          youtube={sc?.youtube_pts ?? null}
                           wiki={sc?.wiki_pts ?? null}
-                          maxScale={75}
+                          maxScale={95}
                         />
                       </td>
                       <td className="px-3 py-3 text-right font-mono text-xs text-rose-300/90 tabular-nums">
@@ -435,6 +452,9 @@ export function PlayersView({
                         }`}
                       >
                         {formatPts(sc?.release_pts)}
+                      </td>
+                      <td className="px-3 py-3 text-right font-mono text-xs text-amber-300/90 tabular-nums">
+                        {formatPts(sc?.youtube_pts)}
                       </td>
                       <td className="px-3 py-3 text-right font-mono text-xs text-sky-300/90 tabular-nums">
                         {formatPts(sc?.wiki_pts)}

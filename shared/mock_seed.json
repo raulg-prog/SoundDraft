@@ -4,7 +4,9 @@
     "releases_and_views": [
       "2026-12-14",
       "2026-12-20"
-    ]
+    ],
+    "youtube": "2026-12-27",
+    "youtube_basis": "baseline"
   },
   "artists": [
     {
@@ -16,7 +18,8 @@
       ],
       "mbid": "381086ea-f511-4aba-bdf9-71c753dc5077",
       "deezer_id": 525046,
-      "wiki_slug": "Kendrick_Lamar"
+      "wiki_slug": "Kendrick_Lamar",
+      "youtube_channel_id": "UC3lBXcrKFnFAFkfVk5WuKcQ"
     },
     {
       "id": "8a0b992c-5e7e-53c3-bb25-467b2afd2593",
@@ -27,7 +30,8 @@
       ],
       "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
       "deezer_id": 246791,
-      "wiki_slug": "Drake_(musician)"
+      "wiki_slug": "Drake_(musician)",
+      "youtube_channel_id": "UCByOQJjav0CUDwxCk-jVNRQ"
     },
     {
       "id": "4f57645b-a35c-5451-900e-cabd7c645c94",
@@ -38,7 +42,8 @@
       ],
       "mbid": "b95ce3ff-3d05-4e87-9e01-c97b66af13d4",
       "deezer_id": 13,
-      "wiki_slug": "Eminem"
+      "wiki_slug": "Eminem",
+      "youtube_channel_id": "UCfM3zsQsOnfWNUppiycmBuw"
     },
     {
       "id": "2f56f704-de22-5e03-b7db-ebecca07ad2a",
@@ -49,7 +54,8 @@
       ],
       "mbid": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6",
       "deezer_id": 4495513,
-      "wiki_slug": "Travis_Scott"
+      "wiki_slug": "Travis_Scott",
+      "youtube_channel_id": "UCtxdfwb9wfkoGocVUAJ-Bmg"
     },
     {
       "id": "73f02035-234d-51e6-9b3d-64b1ee11d2a7",
@@ -60,7 +66,8 @@
       ],
       "mbid": "1036b808-f58c-4a3e-b461-a2c4492ecf1b",
       "deezer_id": 382937,
-      "wiki_slug": "Nicki_Minaj"
+      "wiki_slug": "Nicki_Minaj",
+      "youtube_channel_id": "UC3jOd7GUMhpgJRBhiLzuLsg"
     },
     {
       "id": "ca68ff23-7475-5929-bd32-bff292244459",
@@ -71,7 +78,8 @@
       ],
       "mbid": "5f95440d-7737-4a36-9bcf-c05337f7129b",
       "deezer_id": 5131091,
-      "wiki_slug": "Denzel_Curry"
+      "wiki_slug": "Denzel_Curry",
+      "youtube_channel_id": "UCiKxNv_MHAShqT2lATxG_Wg"
     },
     {
       "id": "f69c30ef-284e-54a8-9a64-eba836e444fa",
@@ -82,7 +90,8 @@
       ],
       "mbid": "3cdb40fe-a63e-4bb9-b40d-17cda5f50979",
       "deezer_id": 4578590,
-      "wiki_slug": "Little_Simz"
+      "wiki_slug": "Little_Simz",
+      "youtube_channel_id": "UC89IYKXyf15qNezA7IuFG1A"
     },
     {
       "id": "d656be57-018f-5b61-9879-3eb1965c4954",
@@ -93,7 +102,8 @@
       ],
       "mbid": "d616b606-cf6a-4b6e-ab0f-e253b8db6610",
       "deezer_id": 8409650,
-      "wiki_slug": "JID"
+      "wiki_slug": "JID",
+      "youtube_channel_id": "UC3WIRbOw46MsbycRc1N5x4g"
     },
     {
       "id": "5736502d-cc0d-54e8-b811-83e8942b709c",
@@ -104,7 +114,8 @@
       ],
       "mbid": "9f75277c-b283-4846-ac8c-f932255cd0ac",
       "deezer_id": 51965252,
-      "wiki_slug": "Doechii"
+      "wiki_slug": "Doechii",
+      "youtube_channel_id": "UCksiqtuWYtN2YluvAQnV2dQ"
     },
     {
       "id": "f4f2a13f-8cea-5b3b-aa64-ac134bcc7ea3",
@@ -115,7 +126,8 @@
       ],
       "mbid": "057d211a-fba8-42d7-ad14-41f41d6f762f",
       "deezer_id": 253278,
-      "wiki_slug": "Saba_(rapper)"
+      "wiki_slug": "Saba_(rapper)",
+      "youtube_channel_id": "UCSpnyV4h2tmp7G_mwyjrUMg"
     },
     {
       "id": "dcbd9ce2-6c01-5a1a-a95d-9de24453409c",
@@ -126,7 +138,8 @@
       ],
       "mbid": "20244d07-534f-4eff-b4d4-930878889970",
       "deezer_id": 12246,
-      "wiki_slug": "Taylor_Swift"
+      "wiki_slug": "Taylor_Swift",
+      "youtube_channel_id": "UCqECaJ8Gagnn7YCbPEzWH6g"
     },
     {
       "id": "70b888cb-1759-5c8c-ad4a-aa695329d971",
@@ -137,7 +150,8 @@
       ],
       "mbid": "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387",
       "deezer_id": 1562681,
-      "wiki_slug": "Ariana_Grande"
+      "wiki_slug": "Ariana_Grande",
+      "youtube_channel_id": "UC9CoOnJkIBMdeijd9qYoT_g"
     },
     {
       "id": "bf6dfdf4-a833-5ecf-a58e-8d782c4a4680",
@@ -148,7 +162,8 @@
       ],
       "mbid": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
       "deezer_id": 8706544,
-      "wiki_slug": "Dua_Lipa"
+      "wiki_slug": "Dua_Lipa",
+      "youtube_channel_id": "UC-J-KZfRV8c13fOCkhXdLiQ"
     },
     {
       "id": "7317765a-d65a-5a73-9b06-b858a93d56ec",
@@ -159,7 +174,8 @@
       ],
       "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
       "deezer_id": 9635624,
-      "wiki_slug": "Billie_Eilish"
+      "wiki_slug": "Billie_Eilish",
+      "youtube_channel_id": "UCiGm_E4ZwYSHV3bcW1pnSeQ"
     },
     {
       "id": "5c1ea521-a3e9-54de-900c-6ce537bf18d0",
@@ -170,7 +186,8 @@
       ],
       "mbid": "650e7db6-b795-4eb5-a702-5ea2fc46c848",
       "deezer_id": 75491,
-      "wiki_slug": "Lady_Gaga"
+      "wiki_slug": "Lady_Gaga",
+      "youtube_channel_id": "UCNL1ZadSjHpjm4q9j2sVtOA"
     },
     {
       "id": "94da5cc0-eb3f-5efb-afd3-a1c08d44573a",
@@ -181,7 +198,8 @@
       ],
       "mbid": "09887aa7-226e-4ecc-9a0c-02d2ae5777e1",
       "deezer_id": 1002521,
-      "wiki_slug": "Carly_Rae_Jepsen"
+      "wiki_slug": "Carly_Rae_Jepsen",
+      "youtube_channel_id": "UC-4NAdFIP6h9BmtGUFL94Pg"
     },
     {
       "id": "fefc256e-4494-5fd6-bd29-2f5eb5c8b883",
@@ -192,7 +210,8 @@
       ],
       "mbid": "b711d64a-32d1-4605-a366-0205d7256dc3",
       "deezer_id": 68939572,
-      "wiki_slug": "Griff_(singer)"
+      "wiki_slug": "Griff_(singer)",
+      "youtube_channel_id": "UCIY8ucMI3c54m9P35x6UZOw"
     },
     {
       "id": "c677f395-6391-58a4-93a0-47cfaa65dfe2",
@@ -203,7 +222,8 @@
       ],
       "mbid": "c2f6c57f-27ba-4c0d-b2fd-3348961e79a1",
       "deezer_id": 13022633,
-      "wiki_slug": "Maisie_Peters"
+      "wiki_slug": "Maisie_Peters",
+      "youtube_channel_id": "UCJvnOmwPOgeLczo7zLzb5Xg"
     },
     {
       "id": "8a8ecf33-d9b9-51a5-9880-d2961134eb28",
@@ -214,7 +234,8 @@
       ],
       "mbid": "52494f9b-789d-4467-bcaf-9915e70cc8f6",
       "deezer_id": 4680004,
-      "wiki_slug": "Rina_Sawayama"
+      "wiki_slug": "Rina_Sawayama",
+      "youtube_channel_id": "UCVI-gmqb3PhWwecTigx8P7Q"
     },
     {
       "id": "35144b70-05c7-5f0e-9a06-e9f6d4de5710",
@@ -225,7 +246,8 @@
       ],
       "mbid": "736c8ea9-b5c3-4c5f-8782-28e633f0c084",
       "deezer_id": 83527112,
-      "wiki_slug": "Holly_Humberstone"
+      "wiki_slug": "Holly_Humberstone",
+      "youtube_channel_id": "UC0xtJUctDSc7QncZAHYU26g"
     },
     {
       "id": "4d565705-c96b-5812-a0f2-1d4c73eec0a9",
@@ -236,7 +258,8 @@
       ],
       "mbid": "859d0860-d480-4efd-970c-c05d5f1776b8",
       "deezer_id": 145,
-      "wiki_slug": "Beyoncé"
+      "wiki_slug": "Beyoncé",
+      "youtube_channel_id": "UCuHzBCaKmtaLcRAOoazhCPA"
     },
     {
       "id": "455a359c-9931-59b7-8a44-f06e563f3fc7",
@@ -247,7 +270,8 @@
       ],
       "mbid": "c8b03190-306c-4120-bb0b-6f2ebfc06ea9",
       "deezer_id": 4050205,
-      "wiki_slug": "The_Weeknd"
+      "wiki_slug": "The_Weeknd",
+      "youtube_channel_id": "UC0WP5P-ufpRfjbNrmOWwLBQ"
     },
     {
       "id": "a1031d3b-ee31-5c8f-9339-18e1ee0323fe",
@@ -258,7 +282,8 @@
       ],
       "mbid": "272989c8-5535-492d-a25c-9f58803e027f",
       "deezer_id": 5531258,
-      "wiki_slug": "SZA"
+      "wiki_slug": "SZA",
+      "youtube_channel_id": "UCO5IQ70V7l-XpHW40HwaGsw"
     },
     {
       "id": "8197a58c-4fd1-5314-9ff8-d017bfbc6e88",
@@ -269,7 +294,8 @@
       ],
       "mbid": "e520459c-dff4-491d-a6e4-c97be35e0044",
       "deezer_id": 1350335,
-      "wiki_slug": "Frank_Ocean"
+      "wiki_slug": "Frank_Ocean",
+      "youtube_channel_id": "UCqf-kTp9ERV5T1rPayno7LA"
     },
     {
       "id": "3e32c15a-ab62-5ad8-948e-bc2b19187dc7",
@@ -280,7 +306,8 @@
       ],
       "mbid": "3414d446-735a-443c-931f-10634f57e5b9",
       "deezer_id": 17,
-      "wiki_slug": "Usher_(musician)"
+      "wiki_slug": "Usher_(musician)",
+      "youtube_channel_id": "UCaNrhBiXsXIM2epDl_kEzgQ"
     },
     {
       "id": "9cee09e4-aaad-55b4-845b-d3ecd57885b8",
@@ -291,7 +318,8 @@
       ],
       "mbid": "28d83274-26ab-4a6a-b9ff-340f4784e7dd",
       "deezer_id": 5000503,
-      "wiki_slug": "Victoria_Monét"
+      "wiki_slug": "Victoria_Monét",
+      "youtube_channel_id": "UCF-Gj_k3Uk4WnK2UhJcSzYg"
     },
     {
       "id": "9ef69d3b-f4bd-5cef-ae19-afd1ef906cac",
@@ -302,7 +330,8 @@
       ],
       "mbid": "94c64122-dbd4-4927-b2fa-f204b0b4b0c2",
       "deezer_id": 8973774,
-      "wiki_slug": "Ravyn_Lenae"
+      "wiki_slug": "Ravyn_Lenae",
+      "youtube_channel_id": "UCtgNg5yxCyfjEE7Q7KeSmBw"
     },
     {
       "id": "a1393c0e-9993-503b-8607-ba9db5b01d13",
@@ -313,7 +342,8 @@
       ],
       "mbid": "37e87694-b263-4ff4-839f-463f78cfef54",
       "deezer_id": 1428258,
-      "wiki_slug": "Cleo_Sol"
+      "wiki_slug": "Cleo_Sol",
+      "youtube_channel_id": "UCWidoOTxhIgG8zNW1iID_nQ"
     },
     {
       "id": "30ee971c-651d-5cea-911e-b5f8f347f21d",
@@ -324,7 +354,8 @@
       ],
       "mbid": "66acfbaf-a28e-49c1-aeff-ef92e4358d90",
       "deezer_id": 230831685,
-      "wiki_slug": "Muni_Long"
+      "wiki_slug": "Muni_Long",
+      "youtube_channel_id": "UCI0ID2m2N-kKswd7x9AeCgw"
     },
     {
       "id": "d2ae3dca-1099-5e91-aa14-e9bc935d6c66",
@@ -335,7 +366,8 @@
       ],
       "mbid": "69d9dfd7-19b7-4a75-8a53-9f733fb5d774",
       "deezer_id": 7420680,
-      "wiki_slug": "Leon_Bridges"
+      "wiki_slug": "Leon_Bridges",
+      "youtube_channel_id": "UCQr1Q3uFt1K7KhMkDxa9q2w"
     },
     {
       "id": "a89b54b6-97d7-5aa2-94f7-916abc5c57cc",
@@ -346,7 +378,8 @@
       ],
       "mbid": "65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
       "deezer_id": 119,
-      "wiki_slug": "Metallica"
+      "wiki_slug": "Metallica",
+      "youtube_channel_id": "UCbulh9WdLtEXiooRcYK7SWw"
     },
     {
       "id": "d20d0823-e0d2-54cf-bdd6-e1c3a6f92e27",
@@ -357,7 +390,8 @@
       ],
       "mbid": "67f66c07-6e61-4026-ade5-7e782fad3a5d",
       "deezer_id": 566,
-      "wiki_slug": "Foo_Fighters"
+      "wiki_slug": "Foo_Fighters",
+      "youtube_channel_id": "UCi2KNss4Yx73NG0JARSFe0A"
     },
     {
       "id": "589b8c37-8cc6-57c6-a969-d653c033787a",
@@ -368,7 +402,8 @@
       ],
       "mbid": "f59c5520-5f46-4d2c-b2c4-822eabf53419",
       "deezer_id": 92,
-      "wiki_slug": "Linkin_Park"
+      "wiki_slug": "Linkin_Park",
+      "youtube_channel_id": "UCZU9T1ceaOgwfLRq7OKFU4Q"
     },
     {
       "id": "2239a016-217a-5293-91a0-0b494699ca6d",
@@ -379,7 +414,8 @@
       ],
       "mbid": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
       "deezer_id": 412,
-      "wiki_slug": "Queen_(band)"
+      "wiki_slug": "Queen_(band)",
+      "youtube_channel_id": "UCiMhD4jzUqG-IgPzUmmytRQ"
     },
     {
       "id": "61d76217-83cf-5e3a-81cf-54b43846f1f2",
@@ -390,7 +426,8 @@
       ],
       "mbid": "66c662b6-6e2f-4930-8610-912e24c63ed1",
       "deezer_id": 115,
-      "wiki_slug": "AC/DC"
+      "wiki_slug": "AC/DC",
+      "youtube_channel_id": "UCB0JSO6d5ysH2Mmqz5I9rIw"
     },
     {
       "id": "a74c13e4-2048-5744-bca6-1e15fc211092",
@@ -401,7 +438,8 @@
       ],
       "mbid": "7b748dac-f5ce-45a7-9b95-c1d8b5b013ed",
       "deezer_id": 1072674,
-      "wiki_slug": "Turnstile_(band)"
+      "wiki_slug": "Turnstile_(band)",
+      "youtube_channel_id": "UCP5O_Y-RbtVJUEv4uLP-O8A"
     },
     {
       "id": "43b21afa-bd90-56b5-96a4-28e76406c5d9",
@@ -412,7 +450,8 @@
       ],
       "mbid": "9c935736-7530-41e4-b776-1dbcf534c061",
       "deezer_id": 13321745,
-      "wiki_slug": "Spiritbox"
+      "wiki_slug": "Spiritbox",
+      "youtube_channel_id": "UCmWxquutalJ1ZjdmWLdlhSg"
     },
     {
       "id": "7e20dd8c-cdb6-5e84-92bf-188423519641",
@@ -423,7 +462,8 @@
       ],
       "mbid": "775ad383-ac2d-479a-af9d-b561442cb749",
       "deezer_id": 11025166,
-      "wiki_slug": "Sleep_Token"
+      "wiki_slug": "Sleep_Token",
+      "youtube_channel_id": "UC-FsT1b7rc-mKVOjikjw5jg"
     },
     {
       "id": "a00b6ddd-bd11-5695-a4e4-da85bcabefa8",
@@ -434,7 +474,8 @@
       ],
       "mbid": "7f625f35-7e53-4f08-9201-16643979484b",
       "deezer_id": 7716640,
-      "wiki_slug": "The_Warning_(band)"
+      "wiki_slug": "The_Warning_(band)",
+      "youtube_channel_id": "UCeZHVOA5rP9rHoa7zKCx7kQ"
     },
     {
       "id": "9bcfe91b-f999-55c8-a077-50de43cad2de",
@@ -445,7 +486,8 @@
       ],
       "mbid": "49a6efb9-9b52-44ce-8167-7cb1c21a8c45",
       "deezer_id": 112937382,
-      "wiki_slug": "Mammoth_(band)"
+      "wiki_slug": "Mammoth_(band)",
+      "youtube_channel_id": "UCIzomCKpD_K71FGHvoljNFg"
     },
     {
       "id": "4011354e-0479-566b-be31-df8108f85d60",
@@ -456,7 +498,8 @@
       ],
       "mbid": "89aa5ecb-59ad-46f5-b3eb-2d424e941f19",
       "deezer_id": 10583405,
-      "wiki_slug": "Bad_Bunny"
+      "wiki_slug": "Bad_Bunny",
+      "youtube_channel_id": "UCmBA_wu8xGg1OfOkfW13Q0Q"
     },
     {
       "id": "e95e21a6-49ae-5394-9414-19fda0649e11",
@@ -467,7 +510,8 @@
       ],
       "mbid": "bf24ca37-25f4-4e34-9aec-460b94364cfc",
       "deezer_id": 160,
-      "wiki_slug": "Shakira"
+      "wiki_slug": "Shakira",
+      "youtube_channel_id": "UCYLNGLIzMhRTi6ZOLjAPSmw"
     },
     {
       "id": "46e12993-b1d6-587a-b5fa-370df026ddf0",
@@ -478,7 +522,8 @@
       ],
       "mbid": "de22adae-f8ac-414f-b653-b0162611bd60",
       "deezer_id": 5297021,
-      "wiki_slug": "Karol_G"
+      "wiki_slug": "Karol_G",
+      "youtube_channel_id": "UCZuPJZ2kGFdlbQu1qotZaHw"
     },
     {
       "id": "fce72f01-157e-54c3-b788-1667fe37f050",
@@ -489,7 +534,8 @@
       ],
       "mbid": "5bdeb32d-56a5-4b6d-a768-264101fa0a0a",
       "deezer_id": 4860761,
-      "wiki_slug": "J_Balvin"
+      "wiki_slug": "J_Balvin",
+      "youtube_channel_id": "UCt-k6JwNWHMXDBGm9IYHdsg"
     },
     {
       "id": "ed003f06-f5f1-55da-a674-d0ae7a39d6a1",
@@ -500,7 +546,8 @@
       ],
       "mbid": "25f3abd9-63b5-471a-bd25-feb9672dfa11",
       "deezer_id": 554792,
-      "wiki_slug": "Rosalía"
+      "wiki_slug": "Rosalía",
+      "youtube_channel_id": "UCQt9awGIFZeldFsATZNeJag"
     },
     {
       "id": "604c9961-2dbc-568b-8919-ea3e8879fcfb",
@@ -511,7 +558,8 @@
       ],
       "mbid": "197b70c7-8910-4030-ad03-632d82aa40e3",
       "deezer_id": 11289472,
-      "wiki_slug": "Rauw_Alejandro"
+      "wiki_slug": "Rauw_Alejandro",
+      "youtube_channel_id": "UC_Av98lDjf5KvFib5elhpYg"
     },
     {
       "id": "26034c06-9773-5700-9316-74bd34443efb",
@@ -522,7 +570,8 @@
       ],
       "mbid": "c4442130-e7f2-40aa-bcab-b921cc45a365",
       "deezer_id": 139171932,
-      "wiki_slug": "Young_Miko"
+      "wiki_slug": "Young_Miko",
+      "youtube_channel_id": "UCcsuP-RU90LNZBluSJNJXiQ"
     },
     {
       "id": "cf41db1d-9570-52f3-82a5-f128b76db2ac",
@@ -533,7 +582,8 @@
       ],
       "mbid": "2ceb4e66-4eaa-4dba-ad3a-30df3b742557",
       "deezer_id": 6722,
-      "wiki_slug": "Natalia_Lafourcade"
+      "wiki_slug": "Natalia_Lafourcade",
+      "youtube_channel_id": "UCKw8oP0rF37jTEq_3R8O5Mg"
     },
     {
       "id": "19b34604-db34-52dc-a449-7884b7794e9f",
@@ -544,7 +594,8 @@
       ],
       "mbid": "88e70937-92ae-4a15-bfc6-a94940ce916b",
       "deezer_id": 12346612,
-      "wiki_slug": "Nathy_Peluso"
+      "wiki_slug": "Nathy_Peluso",
+      "youtube_channel_id": "UCTjZWgoZjy-rn7nAjdtIdyQ"
     },
     {
       "id": "bf7e1215-fe3b-5488-b675-92ac5dae8b06",
@@ -555,7 +606,8 @@
       ],
       "mbid": "f6707e26-2a9a-49af-8607-9f8c7f7c2dc9",
       "deezer_id": 53825042,
-      "wiki_slug": "Villano_Antillano"
+      "wiki_slug": "Villano_Antillano",
+      "youtube_channel_id": "UCbOA3xYH--7nP0gQ2rgKUxg"
     },
     {
       "id": "4d67009c-1182-504f-8dae-2f578857a108",
@@ -566,7 +618,8 @@
       ],
       "mbid": "1d543e07-d0d2-4834-a8db-d65c50c2a856",
       "deezer_id": 8741,
-      "wiki_slug": "Dolly_Parton"
+      "wiki_slug": "Dolly_Parton",
+      "youtube_channel_id": "UCuGuRQHrvoNsD-AolV0X39g"
     },
     {
       "id": "b0ad1aa5-f368-5bf0-8181-1660637d1727",
@@ -577,7 +630,8 @@
       ],
       "mbid": "c20ee61f-071f-4e65-9c81-45ee931a54ce",
       "deezer_id": 9626504,
-      "wiki_slug": "Luke_Combs"
+      "wiki_slug": "Luke_Combs",
+      "youtube_channel_id": "UCOSIXyYdT93OzpRnAuWaKjQ"
     },
     {
       "id": "5a4fe8f8-0857-5312-b4e4-e16b31e1725b",
@@ -588,7 +642,8 @@
       ],
       "mbid": "2077273e-eaa1-4f49-903c-f286ededecb9",
       "deezer_id": 7188840,
-      "wiki_slug": "Morgan_Wallen"
+      "wiki_slug": "Morgan_Wallen",
+      "youtube_channel_id": "UCzIyoPv6j1MAZpDHKLGP_eA"
     },
     {
       "id": "ed99bdf6-ec93-5c00-bb0e-bf309185d627",
@@ -599,7 +654,8 @@
       ],
       "mbid": "70f0e309-5418-49b6-a130-666e2f76eecd",
       "deezer_id": 4388,
-      "wiki_slug": "Carrie_Underwood"
+      "wiki_slug": "Carrie_Underwood",
+      "youtube_channel_id": "UCBxZZfQ8R2xtk0YEU1d8l4Q"
     },
     {
       "id": "b1cdf25d-4ece-5c5c-9264-5299f379ea32",
@@ -610,7 +666,8 @@
       ],
       "mbid": "71d58182-aa37-4c04-b21a-efe46ea0f221",
       "deezer_id": 343290,
-      "wiki_slug": "Chris_Stapleton"
+      "wiki_slug": "Chris_Stapleton",
+      "youtube_channel_id": "UCsdXkstc8jFC3zpMYdEz_zA"
     },
     {
       "id": "5dd8e3d8-7930-5705-871a-9cdb7e103e78",
@@ -621,7 +678,8 @@
       ],
       "mbid": "9eb2030a-c311-4cbf-a8f2-c57a58aa18ce",
       "deezer_id": 122856502,
-      "wiki_slug": "Megan_Moroney"
+      "wiki_slug": "Megan_Moroney",
+      "youtube_channel_id": "UCVJw311xTzReixTY2r9P8HQ"
     },
     {
       "id": "c0d4b8ba-0aad-5122-a236-7f8a16d665c2",
@@ -632,7 +690,8 @@
       ],
       "mbid": "9939a762-5ca9-4c12-a735-0d62e21df4e3",
       "deezer_id": 129324502,
-      "wiki_slug": "Zach_Top"
+      "wiki_slug": "Zach_Top",
+      "youtube_channel_id": "UCAVE5TaLXoSAs3DBT4Wqcug"
     },
     {
       "id": "f2234e81-6363-5376-91a0-5fdf0b934b8b",
@@ -643,7 +702,8 @@
       ],
       "mbid": "684875cb-f334-4979-8043-ee8ec91000b9",
       "deezer_id": 8702226,
-      "wiki_slug": "Hailey_Whitters"
+      "wiki_slug": "Hailey_Whitters",
+      "youtube_channel_id": "UCGAEZ_7FXyFmFhR1aSFZbXg"
     },
     {
       "id": "5aafd60f-abce-5507-955f-e588966c68c4",
@@ -654,7 +714,8 @@
       ],
       "mbid": "4a27848e-ffdc-45d2-bed4-f5d62b85dc3e",
       "deezer_id": 109798502,
-      "wiki_slug": "Sierra_Ferrell"
+      "wiki_slug": "Sierra_Ferrell",
+      "youtube_channel_id": "UCbjFZTjyAveA2dOTCmkZ3ng"
     },
     {
       "id": "cedeb77a-7e84-5c7a-a23f-71f5755c07a7",
@@ -665,7 +726,8 @@
       ],
       "mbid": "cf391be8-a609-4fcf-8de1-0eff6b639ae5",
       "deezer_id": 7842330,
-      "wiki_slug": "Charley_Crockett"
+      "wiki_slug": "Charley_Crockett",
+      "youtube_channel_id": "UCfS0_RlajN4KRnUlPA7WJyg"
     },
     {
       "id": "2847bbdd-f8c0-5dba-b75d-4446e7da20de",
@@ -676,7 +738,8 @@
       ],
       "mbid": "8dd98bdc-80ec-4e93-8509-2f46bafc09a7",
       "deezer_id": 12178,
-      "wiki_slug": "Calvin_Harris"
+      "wiki_slug": "Calvin_Harris",
+      "youtube_channel_id": "UCIjYyZxkFucP_W-tmXg_9Ow"
     },
     {
       "id": "7c03e3e8-4e1c-5ebe-8ced-b0b455059e48",
@@ -687,7 +750,8 @@
       ],
       "mbid": "302bd7b9-d012-4360-897a-93b00c855680",
       "deezer_id": 542,
-      "wiki_slug": "David_Guetta"
+      "wiki_slug": "David_Guetta",
+      "youtube_channel_id": "UC1l7wYrva1qCH-wgqcHaaRg"
     },
     {
       "id": "d1c35ac2-1587-5b64-850d-c4af43379308",
@@ -698,7 +762,8 @@
       ],
       "mbid": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
       "deezer_id": 525643,
-      "wiki_slug": "Skrillex"
+      "wiki_slug": "Skrillex",
+      "youtube_channel_id": "UC_TVqp_SyG6j5hG-xVRy95A"
     },
     {
       "id": "f80daa20-046d-5183-815d-f1bf7b24134d",
@@ -709,7 +774,8 @@
       ],
       "mbid": "301b45a4-b8b9-410e-8344-4b4eaf96691a",
       "deezer_id": 7890702,
-      "wiki_slug": "Marshmello"
+      "wiki_slug": "Marshmello",
+      "youtube_channel_id": "UCEdvpU2pFRCVqU6yIPyTpMQ"
     },
     {
       "id": "fcb5843b-59be-52fc-857b-94030357ddda",
@@ -720,7 +786,8 @@
       ],
       "mbid": "aabb1d9f-be12-45b3-a84d-a1fc3e8181fd",
       "deezer_id": 434,
-      "wiki_slug": "Tiësto"
+      "wiki_slug": "Tiësto",
+      "youtube_channel_id": "UCPk3RMMXAfLhMJPFpQhye9g"
     },
     {
       "id": "4a08b970-9940-5d10-947b-5f53ea1590bb",
@@ -731,7 +798,8 @@
       ],
       "mbid": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
       "deezer_id": 76053262,
-      "wiki_slug": "Fred_Again"
+      "wiki_slug": "Fred_Again",
+      "youtube_channel_id": "UCXF6DMVLIVRr2OQAqyfEGeg"
     },
     {
       "id": "4aeba8c8-3cc1-510c-a349-66c23cc4859f",
@@ -742,7 +810,8 @@
       ],
       "mbid": "7dcf3b98-701a-4309-a90c-eb4179b96ea9",
       "deezer_id": 110278032,
-      "wiki_slug": "Barry_Can't_Swim"
+      "wiki_slug": "Barry_Can't_Swim",
+      "youtube_channel_id": "UCZzcXAFaM07PNe5aU0OYUNw"
     },
     {
       "id": "bda6aa65-d726-5f89-8efb-0178406d4355",
@@ -753,7 +822,8 @@
       ],
       "mbid": "4c41d78d-9dd5-430d-81ea-286052158293",
       "deezer_id": 9549148,
-      "wiki_slug": "Peggy_Gou"
+      "wiki_slug": "Peggy_Gou",
+      "youtube_channel_id": "UCWd5yMFDEuSCWzTM4xuA1fg"
     },
     {
       "id": "c633386d-1818-5edb-907e-bd45400a745d",
@@ -764,7 +834,8 @@
       ],
       "mbid": "4ae36ade-1798-48c4-b06b-cc68b7d3d83f",
       "deezer_id": 864274,
-      "wiki_slug": "Porter_Robinson"
+      "wiki_slug": "Porter_Robinson",
+      "youtube_channel_id": "UCKKKYE55BVswHgKihx5YXew"
     },
     {
       "id": "374263bf-c80a-5de6-8cc5-93447dd7fa90",
@@ -775,7 +846,8 @@
       ],
       "mbid": "fa1de503-aba7-41fa-a1ed-371b3e87a717",
       "deezer_id": 1517560,
-      "wiki_slug": "Madeon"
+      "wiki_slug": "Madeon",
+      "youtube_channel_id": "UCqMDNf3Pn5L7pcNkuSEeO3w"
     },
     {
       "id": "59365049-f5b0-5a1f-98ce-5438ae57afa8",
@@ -786,7 +858,8 @@
       ],
       "mbid": "a74b1b7f-71a5-4011-9441-d0b5e4122711",
       "deezer_id": 399,
-      "wiki_slug": "Radiohead"
+      "wiki_slug": "Radiohead",
+      "youtube_channel_id": "UCq19-LqvG35A-30oyAiPiqA"
     },
     {
       "id": "a4a9b6a7-10ec-5b7e-8f79-a546a907aa18",
@@ -797,7 +870,8 @@
       ],
       "mbid": "ada7a83c-e3e1-40f1-93f9-3e73dbc9298a",
       "deezer_id": 1182,
-      "wiki_slug": "Arctic_Monkeys"
+      "wiki_slug": "Arctic_Monkeys",
+      "youtube_channel_id": "UC-KTRBl9_6AX10-Y7IKwKdw"
     },
     {
       "id": "970c4416-f684-5778-9cdd-79d03118466d",
@@ -808,7 +882,8 @@
       ],
       "mbid": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
       "deezer_id": 134790,
-      "wiki_slug": "Tame_Impala"
+      "wiki_slug": "Tame_Impala",
+      "youtube_channel_id": "UCdI8MAC5HoPJSJ4zrgDDI-Q"
     },
     {
       "id": "5a613b9d-fc3f-53bc-8997-4e25ac258379",
@@ -819,7 +894,8 @@
       ],
       "mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
       "deezer_id": 1424821,
-      "wiki_slug": "Lana_Del_Rey"
+      "wiki_slug": "Lana_Del_Rey",
+      "youtube_channel_id": "UCqk3CdGN_j8IR9z4uBbVPSg"
     },
     {
       "id": "55b08499-77e2-5b96-8373-089fe837f068",
@@ -830,7 +906,8 @@
       ],
       "mbid": "f181961b-20f7-459e-89de-920ef03c7ed0",
       "deezer_id": 569,
-      "wiki_slug": "The_Strokes"
+      "wiki_slug": "The_Strokes",
+      "youtube_channel_id": "UC28OQSWdiW7jkadedZRRyZA"
     },
     {
       "id": "0a6458c5-1fad-519a-9adb-bbcde4f5e278",
@@ -841,7 +918,8 @@
       ],
       "mbid": "8c529495-91f5-4e2f-b71b-adcb66878d04",
       "deezer_id": 9541274,
-      "wiki_slug": "Japanese_Breakfast"
+      "wiki_slug": "Japanese_Breakfast",
+      "youtube_channel_id": "UC7RgHJCaozoM7mdjmJmca4Q"
     },
     {
       "id": "913d8aae-dfa0-55bd-94e6-d8f7358e5354",
@@ -852,7 +930,8 @@
       ],
       "mbid": "90744b3e-363a-458e-8da1-e3e392a489c4",
       "deezer_id": 134334152,
-      "wiki_slug": "Wet_Leg"
+      "wiki_slug": "Wet_Leg",
+      "youtube_channel_id": "UCIuyI9I_DlDwxykE7Kt7h2g"
     },
     {
       "id": "c2f396fd-1ddc-57f6-be09-9d53c2ec7a38",
@@ -863,7 +942,8 @@
       ],
       "mbid": "99450990-b24e-4132-bb68-235f8c3e2564",
       "deezer_id": 5298885,
-      "wiki_slug": "Alvvays"
+      "wiki_slug": "Alvvays",
+      "youtube_channel_id": "UCFwM7mqRJQltXEduilGLHYg"
     },
     {
       "id": "55b5e8e9-c9fc-55c8-9d6c-95ba47e587a3",
@@ -874,7 +954,8 @@
       ],
       "mbid": "84803b1d-dcb3-490d-9af5-debbba64a011",
       "deezer_id": 10758284,
-      "wiki_slug": "Soccer_Mommy"
+      "wiki_slug": "Soccer_Mommy",
+      "youtube_channel_id": "UC180845j-9D20NXXB6R6GYA"
     },
     {
       "id": "30d72d9e-9d67-50f4-a6dc-3e8091234c65",
@@ -885,7 +966,8 @@
       ],
       "mbid": "86cd4d38-857c-42bd-a5da-9acedcab1e01",
       "deezer_id": 5211099,
-      "wiki_slug": "Snail_Mail_(musician)"
+      "wiki_slug": "Snail_Mail_(musician)",
+      "youtube_channel_id": "UCQZIsRAM07-9XlA2ciwwvLA"
     },
     {
       "id": "779d33b8-b740-50f2-b70f-ec2f88bf1e03",
@@ -896,7 +978,8 @@
       ],
       "mbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
       "deezer_id": 6982223,
-      "wiki_slug": "BTS"
+      "wiki_slug": "BTS",
+      "youtube_channel_id": "UCLkAepWjdylmXSltofFvsYQ"
     },
     {
       "id": "0932e044-039f-5dd9-b7a0-26b536699bda",
@@ -907,7 +990,8 @@
       ],
       "mbid": "48646387-1664-4c9a-9139-9bfd091b823c",
       "deezer_id": 10803980,
-      "wiki_slug": "Blackpink"
+      "wiki_slug": "Blackpink",
+      "youtube_channel_id": "UCOmHUn--16B90oW2L6FRR3A"
     },
     {
       "id": "8a6d87d7-de5d-5e44-8f4b-2e241ef05c8a",
@@ -918,7 +1002,8 @@
       ],
       "mbid": "8da127cc-c432-418f-b356-ef36210d82ac",
       "deezer_id": 161553,
-      "wiki_slug": "Twice"
+      "wiki_slug": "Twice",
+      "youtube_channel_id": "UCzgxx_DM2Dcb9Y1spb9mUJA"
     },
     {
       "id": "e3056f28-90ce-5547-a185-b82a87b07af7",
@@ -929,7 +1014,8 @@
       ],
       "mbid": "142b343d-bf5a-428c-a64f-6d1a7566bbe9",
       "deezer_id": 13923487,
-      "wiki_slug": "Stray_Kids"
+      "wiki_slug": "Stray_Kids",
+      "youtube_channel_id": "UC9rMiEjNaCSsebs31MRDCRA"
     },
     {
       "id": "38080d34-8022-5160-b17c-b4aa1f2828e7",
@@ -940,7 +1026,8 @@
       ],
       "mbid": "e04d239e-9fa8-49b3-b9b7-9e439c3cb1d1",
       "deezer_id": 240582,
-      "wiki_slug": "Seventeen_(South_Korean_band)"
+      "wiki_slug": "Seventeen_(South_Korean_band)",
+      "youtube_channel_id": "UCfkXDY7vwkcJ8ddFGz8KusA"
     },
     {
       "id": "c62825f0-f755-5ac0-98d4-b5b4a0fa99a4",
@@ -951,7 +1038,8 @@
       ],
       "mbid": "b51c672b-85e0-48fe-8648-470a2422229f",
       "deezer_id": 113547672,
-      "wiki_slug": "Aespa"
+      "wiki_slug": "Aespa",
+      "youtube_channel_id": "UC9GtSLeksfK4yuJ_g1lgQbg"
     },
     {
       "id": "3910cb83-bb9e-5f73-8f16-bb32f593ed47",
@@ -962,7 +1050,8 @@
       ],
       "mbid": "1ee37742-1e3d-4e61-84d2-bc85f4c1459a",
       "deezer_id": 168158797,
-      "wiki_slug": "Le_Sserafim"
+      "wiki_slug": "Le_Sserafim",
+      "youtube_channel_id": "UCs-QBT4qkj_YiQw1ZntDO3g"
     },
     {
       "id": "9b0edb6f-ae63-5e15-9fa1-f4e9a141976e",
@@ -973,7 +1062,8 @@
       ],
       "mbid": "cbe629e3-fbbd-4071-9e12-4c5074c2231b",
       "deezer_id": 6389700,
-      "wiki_slug": "Kiss_of_Life_(group)"
+      "wiki_slug": "Kiss_of_Life_(group)",
+      "youtube_channel_id": "UCvEEeBssb4XxIfWWIB8IjMw"
     },
     {
       "id": "6e6481cb-1149-5bf3-9b46-b2675ab8a798",
@@ -984,7 +1074,8 @@
       ],
       "mbid": "3bd894b2-ec26-4ca0-b6cf-b5e66ead1f2e",
       "deezer_id": 150971252,
-      "wiki_slug": "Billlie"
+      "wiki_slug": "Billlie",
+      "youtube_channel_id": "UCyc9sUCxELTDK9vELO5Fzeg"
     },
     {
       "id": "2546b023-da04-5662-86f6-4206891dc006",
@@ -995,7 +1086,8 @@
       ],
       "mbid": "a97f393a-13a7-4645-8bba-f10bd22d7228",
       "deezer_id": 15219,
-      "wiki_slug": "Dreamcatcher_(group)"
+      "wiki_slug": "Dreamcatcher_(group)",
+      "youtube_channel_id": "UCijULR2sXLutCRBtW3_WEfA"
     },
     {
       "id": "17741396-6dae-5444-abd8-4c85b74cf720",
@@ -1006,7 +1098,8 @@
       ],
       "mbid": "78a19169-ac75-4868-b504-7e2e073118e0",
       "deezer_id": 4338602,
-      "wiki_slug": "Burna_Boy"
+      "wiki_slug": "Burna_Boy",
+      "youtube_channel_id": "UCEzDdNqNkT-7rSfSGSr1hWg"
     },
     {
       "id": "b6be322d-54d5-5871-8282-dc735cf4c366",
@@ -1017,7 +1110,8 @@
       ],
       "mbid": "efc5d365-a448-4e2f-9b5f-4a7c84be725c",
       "deezer_id": 3933641,
-      "wiki_slug": "Wizkid"
+      "wiki_slug": "Wizkid",
+      "youtube_channel_id": "UCE0-Bxu88d4bsGCv34zvtbA"
     },
     {
       "id": "a61f5db1-90e4-581c-b853-3699323a8bec",
@@ -1028,7 +1122,8 @@
       ],
       "mbid": "a9ae7d4b-10f0-4da8-8b8c-21722a074a54",
       "deezer_id": 125372,
-      "wiki_slug": "Davido"
+      "wiki_slug": "Davido",
+      "youtube_channel_id": "UCkBV3nBa0iRdxEGc4DUS3xA"
     },
     {
       "id": "1bb248b2-3c12-50a3-8f15-d5ff2a06d528",
@@ -1039,7 +1134,8 @@
       ],
       "mbid": "5b2a8faa-ffee-4706-a1a8-58f109bc8ca2",
       "deezer_id": 13905711,
-      "wiki_slug": "Tems"
+      "wiki_slug": "Tems",
+      "youtube_channel_id": "UCWfi5ELXGAe-DCA6cOP3aNw"
     },
     {
       "id": "15df642a-2aab-5896-8f24-3115f88bf0be",
@@ -1050,7 +1146,8 @@
       ],
       "mbid": "80fe34d0-6b4f-4ccd-81c3-281ab37f0451",
       "deezer_id": 6165,
-      "wiki_slug": "Angélique_Kidjo"
+      "wiki_slug": "Angélique_Kidjo",
+      "youtube_channel_id": "UCminozacV4jDfaQohcSFyCQ"
     },
     {
       "id": "364ecf37-beda-57d9-874c-45c212db8a31",
@@ -1061,7 +1158,8 @@
       ],
       "mbid": "5c98fc12-be83-4246-ae5b-2184192913b9",
       "deezer_id": 8209,
-      "wiki_slug": "Tinariwen"
+      "wiki_slug": "Tinariwen",
+      "youtube_channel_id": "UCZ3wH-v5zOcq4ZZWI58TGKA"
     },
     {
       "id": "16b1cf89-3f81-5da2-ac1f-5d96a56694f1",
@@ -1072,7 +1170,8 @@
       ],
       "mbid": "d85defaf-b82e-48be-beb5-2672099e392e",
       "deezer_id": 3787071,
-      "wiki_slug": "Mdou_Moctar"
+      "wiki_slug": "Mdou_Moctar",
+      "youtube_channel_id": "UCpGx1YQ4KbGGBcOca3lr0gw"
     },
     {
       "id": "b7dd5f91-4b99-5e2e-8e9b-c94afb9c80f0",
@@ -1083,7 +1182,8 @@
       ],
       "mbid": "12d0b276-b102-4779-ac35-6939c584d9da",
       "deezer_id": 4881338,
-      "wiki_slug": "Arooj_Aftab"
+      "wiki_slug": "Arooj_Aftab",
+      "youtube_channel_id": "UC3-Y8IfhCgjIUNwDySbhQiA"
     },
     {
       "id": "6b0a51a1-0a7d-5086-8bf1-9e531d283e4e",
@@ -1094,7 +1194,8 @@
       ],
       "mbid": "6f5064bb-7dbb-4a44-bac5-04c467394817",
       "deezer_id": 390174,
-      "wiki_slug": "Fatoumata_Diawara"
+      "wiki_slug": "Fatoumata_Diawara",
+      "youtube_channel_id": "UCLQ-HxUl1sWc-uouJ4I7vMA"
     },
     {
       "id": "a3220407-a76d-5861-a95e-b95dfcbfd0d6",
@@ -1105,7 +1206,8 @@
       ],
       "mbid": "02e5d1fe-db84-450d-b58f-b4f5a34a7a35",
       "deezer_id": 71049,
-      "wiki_slug": "Seun_Kuti"
+      "wiki_slug": "Seun_Kuti",
+      "youtube_channel_id": "UCm-orydB8Q7ZXp_6duiGHGA"
     }
   ],
   "weekly_scores": [
@@ -1116,9 +1218,14 @@
       "deezer_pts": 26.666667,
       "release_pts": 0,
       "wiki_pts": 4.4898,
-      "total_pts": 34.156467,
+      "youtube_pts": 15.555556,
+      "youtube_views": 13242428081,
+      "youtube_subscribers": 20400000,
+      "youtube_videos": 40,
+      "delta_views": null,
+      "total_pts": 49.712023,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "8a0b992c-5e7e-53c3-bb25-467b2afd2593",
@@ -1127,9 +1234,14 @@
       "deezer_pts": 37.777778,
       "release_pts": 0,
       "wiki_pts": 6.9686,
-      "total_pts": 59.746378,
+      "youtube_pts": 17.777778,
+      "youtube_views": 25005216255,
+      "youtube_subscribers": 33400000,
+      "youtube_videos": 112,
+      "delta_views": null,
+      "total_pts": 77.524156,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "4f57645b-a35c-5451-900e-cabd7c645c94",
@@ -1138,9 +1250,14 @@
       "deezer_pts": 37.777778,
       "release_pts": 0,
       "wiki_pts": 10.365,
-      "total_pts": 48.142778,
+      "youtube_pts": 20.0,
+      "youtube_views": 39498524306,
+      "youtube_subscribers": 67700000,
+      "youtube_videos": 211,
+      "delta_views": null,
+      "total_pts": 68.142778,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "2f56f704-de22-5e03-b7db-ebecca07ad2a",
@@ -1149,9 +1266,14 @@
       "deezer_pts": 26.666667,
       "release_pts": 0,
       "wiki_pts": 5.7636,
-      "total_pts": 32.430267,
+      "youtube_pts": 11.111111,
+      "youtube_views": 12858096660,
+      "youtube_subscribers": 20900000,
+      "youtube_videos": 21,
+      "delta_views": null,
+      "total_pts": 43.541378,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "73f02035-234d-51e6-9b3d-64b1ee11d2a7",
@@ -1160,9 +1282,14 @@
       "deezer_pts": 26.666667,
       "release_pts": 0,
       "wiki_pts": 4.2776,
-      "total_pts": 30.944267,
+      "youtube_pts": 13.333333,
+      "youtube_views": 13089594235,
+      "youtube_subscribers": 28500000,
+      "youtube_videos": 67,
+      "delta_views": null,
+      "total_pts": 44.2776,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "ca68ff23-7475-5929-bd32-bff292244459",
@@ -1171,9 +1298,14 @@
       "deezer_pts": 11.111111,
       "release_pts": 0,
       "wiki_pts": 2.3284,
-      "total_pts": 13.439511,
+      "youtube_pts": 4.444444,
+      "youtube_views": 698391965,
+      "youtube_subscribers": 1620000,
+      "youtube_videos": 276,
+      "delta_views": null,
+      "total_pts": 17.883955,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "f69c30ef-284e-54a8-9a64-eba836e444fa",
@@ -1182,9 +1314,14 @@
       "deezer_pts": 6.666667,
       "release_pts": 0,
       "wiki_pts": 0.4904,
-      "total_pts": 7.157067,
+      "youtube_pts": 2.222222,
+      "youtube_views": 146249792,
+      "youtube_subscribers": 565000,
+      "youtube_videos": 178,
+      "delta_views": null,
+      "total_pts": 9.379289,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "d656be57-018f-5b61-9879-3eb1965c4954",
@@ -1193,9 +1330,14 @@
       "deezer_pts": 13.333333,
       "release_pts": 0,
       "wiki_pts": 0.3808,
-      "total_pts": 13.714133,
+      "youtube_pts": 6.666667,
+      "youtube_views": 814770314,
+      "youtube_subscribers": 1410000,
+      "youtube_videos": 74,
+      "delta_views": null,
+      "total_pts": 20.3808,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "5736502d-cc0d-54e8-b811-83e8942b709c",
@@ -1204,9 +1346,14 @@
       "deezer_pts": 13.333333,
       "release_pts": 0,
       "wiki_pts": 6.842,
-      "total_pts": 20.175333,
+      "youtube_pts": 8.888889,
+      "youtube_views": 1476903720,
+      "youtube_subscribers": 3330000,
+      "youtube_videos": 304,
+      "delta_views": null,
+      "total_pts": 29.064222,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "f4f2a13f-8cea-5b3b-aa64-ac134bcc7ea3",
@@ -1215,9 +1362,14 @@
       "deezer_pts": 0.0,
       "release_pts": 0,
       "wiki_pts": 0.1142,
+      "youtube_pts": 0.0,
+      "youtube_views": 82041141,
+      "youtube_subscribers": 181000,
+      "youtube_videos": 202,
+      "delta_views": null,
       "total_pts": 0.1142,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "dcbd9ce2-6c01-5a1a-a95d-9de24453409c",
@@ -1226,9 +1378,14 @@
       "deezer_pts": 31.111111,
       "release_pts": 0,
       "wiki_pts": 16.9284,
-      "total_pts": 54.039511,
+      "youtube_pts": 20.0,
+      "youtube_views": 47429460395,
+      "youtube_subscribers": 63600000,
+      "youtube_videos": 668,
+      "delta_views": null,
+      "total_pts": 74.039511,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "70b888cb-1759-5c8c-ad4a-aa695329d971",
@@ -1237,9 +1394,14 @@
       "deezer_pts": 40.0,
       "release_pts": 0,
       "wiki_pts": 16.3948,
-      "total_pts": 71.3948,
+      "youtube_pts": 17.777778,
+      "youtube_views": 34316992766,
+      "youtube_subscribers": 58500000,
+      "youtube_videos": 303,
+      "delta_views": null,
+      "total_pts": 89.172578,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "bf6dfdf4-a833-5ecf-a58e-8d782c4a4680",
@@ -1248,9 +1410,14 @@
       "deezer_pts": 26.666667,
       "release_pts": 0,
       "wiki_pts": 11.7552,
-      "total_pts": 38.421867,
+      "youtube_pts": 11.111111,
+      "youtube_views": 17151646740,
+      "youtube_subscribers": 25600000,
+      "youtube_videos": 343,
+      "delta_views": null,
+      "total_pts": 49.532978,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "7317765a-d65a-5a73-9b06-b858a93d56ec",
@@ -1259,9 +1426,14 @@
       "deezer_pts": 31.111111,
       "release_pts": 0,
       "wiki_pts": 11.396,
-      "total_pts": 42.507111,
+      "youtube_pts": 13.333333,
+      "youtube_views": 24077569213,
+      "youtube_subscribers": 58800000,
+      "youtube_videos": 212,
+      "delta_views": null,
+      "total_pts": 55.840444,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "5c1ea521-a3e9-54de-900c-6ce537bf18d0",
@@ -1270,9 +1442,14 @@
       "deezer_pts": 26.666667,
       "release_pts": 0,
       "wiki_pts": 10.9494,
-      "total_pts": 37.616067,
+      "youtube_pts": 15.555556,
+      "youtube_views": 26618120302,
+      "youtube_subscribers": 31000000,
+      "youtube_videos": 263,
+      "delta_views": null,
+      "total_pts": 53.171623,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "94da5cc0-eb3f-5efb-afd3-a1c08d44573a",
@@ -1281,9 +1458,14 @@
       "deezer_pts": 17.777778,
       "release_pts": 0,
       "wiki_pts": 4.6152,
-      "total_pts": 22.392978,
+      "youtube_pts": 8.888889,
+      "youtube_views": 3319507107,
+      "youtube_subscribers": 4410000,
+      "youtube_videos": 133,
+      "delta_views": null,
+      "total_pts": 31.281867,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "fefc256e-4494-5fd6-bd29-2f5eb5c8b883",
@@ -1292,9 +1474,14 @@
       "deezer_pts": 8.888889,
       "release_pts": 0,
       "wiki_pts": 0.1598,
-      "total_pts": 9.048689,
+      "youtube_pts": 2.222222,
+      "youtube_views": 94303840,
+      "youtube_subscribers": 167000,
+      "youtube_videos": 645,
+      "delta_views": null,
+      "total_pts": 11.270911,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "c677f395-6391-58a4-93a0-47cfaa65dfe2",
@@ -1303,9 +1490,14 @@
       "deezer_pts": 8.888889,
       "release_pts": 0,
       "wiki_pts": 0.4066,
-      "total_pts": 9.295489,
+      "youtube_pts": 6.666667,
+      "youtube_views": 157779495,
+      "youtube_subscribers": 289000,
+      "youtube_videos": 648,
+      "delta_views": null,
+      "total_pts": 15.962156,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "8a8ecf33-d9b9-51a5-9880-d2961134eb28",
@@ -1314,9 +1506,14 @@
       "deezer_pts": 4.444444,
       "release_pts": 0,
       "wiki_pts": 0.9236,
-      "total_pts": 5.368044,
+      "youtube_pts": 4.444444,
+      "youtube_views": 129278287,
+      "youtube_subscribers": 484000,
+      "youtube_videos": 204,
+      "delta_views": null,
+      "total_pts": 9.812488,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "35144b70-05c7-5f0e-9a06-e9f6d4de5710",
@@ -1325,9 +1522,14 @@
       "deezer_pts": 4.444444,
       "release_pts": 0,
       "wiki_pts": 0.7022,
+      "youtube_pts": 0.0,
+      "youtube_views": 80567972,
+      "youtube_subscribers": 151000,
+      "youtube_videos": 294,
+      "delta_views": null,
       "total_pts": 5.146644,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "4d565705-c96b-5812-a0f2-1d4c73eec0a9",
@@ -1336,9 +1538,14 @@
       "deezer_pts": 33.333333,
       "release_pts": 0,
       "wiki_pts": 6.831,
-      "total_pts": 40.164333,
+      "youtube_pts": 17.777778,
+      "youtube_views": 23213714384,
+      "youtube_subscribers": 29600000,
+      "youtube_videos": 268,
+      "delta_views": null,
+      "total_pts": 57.942111,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "455a359c-9931-59b7-8a44-f06e563f3fc7",
@@ -1347,9 +1554,14 @@
       "deezer_pts": 40.0,
       "release_pts": 0,
       "wiki_pts": 5.8588,
-      "total_pts": 48.8588,
+      "youtube_pts": 20.0,
+      "youtube_views": 39346221342,
+      "youtube_subscribers": 40500000,
+      "youtube_videos": 207,
+      "delta_views": null,
+      "total_pts": 68.8588,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "a1031d3b-ee31-5c8f-9339-18e1ee0323fe",
@@ -1358,9 +1570,14 @@
       "deezer_pts": 26.666667,
       "release_pts": 0,
       "wiki_pts": 3.721,
-      "total_pts": 36.387667,
+      "youtube_pts": 13.333333,
+      "youtube_views": 5903103729,
+      "youtube_subscribers": 6850000,
+      "youtube_videos": 38,
+      "delta_views": null,
+      "total_pts": 49.721,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "8197a58c-4fd1-5314-9ff8-d017bfbc6e88",
@@ -1369,9 +1586,14 @@
       "deezer_pts": 22.222222,
       "release_pts": 0,
       "wiki_pts": 3.7958,
-      "total_pts": 29.018022,
+      "youtube_pts": 11.111111,
+      "youtube_views": 2152600914,
+      "youtube_subscribers": 2490000,
+      "youtube_videos": 26,
+      "delta_views": null,
+      "total_pts": 40.129133,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "3e32c15a-ab62-5ad8-948e-bc2b19187dc7",
@@ -1380,9 +1602,14 @@
       "deezer_pts": 33.333333,
       "release_pts": 0,
       "wiki_pts": 2.8226,
-      "total_pts": 36.155933,
+      "youtube_pts": 15.555556,
+      "youtube_views": 9537221795,
+      "youtube_subscribers": 9140000,
+      "youtube_videos": 374,
+      "delta_views": null,
+      "total_pts": 51.711489,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "9cee09e4-aaad-55b4-845b-d3ecd57885b8",
@@ -1391,9 +1618,14 @@
       "deezer_pts": 8.888889,
       "release_pts": 0,
       "wiki_pts": 0.9014,
-      "total_pts": 9.790289,
+      "youtube_pts": 4.444444,
+      "youtube_views": 431009756,
+      "youtube_subscribers": 674000,
+      "youtube_videos": 260,
+      "delta_views": null,
+      "total_pts": 14.234733,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "9ef69d3b-f4bd-5cef-ae19-afd1ef906cac",
@@ -1402,9 +1634,14 @@
       "deezer_pts": 6.666667,
       "release_pts": 0,
       "wiki_pts": 0.325,
-      "total_pts": 6.991667,
+      "youtube_pts": 2.222222,
+      "youtube_views": 368566117,
+      "youtube_subscribers": 340000,
+      "youtube_videos": 181,
+      "delta_views": null,
+      "total_pts": 9.213889,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "a1393c0e-9993-503b-8607-ba9db5b01d13",
@@ -1413,9 +1650,14 @@
       "deezer_pts": 8.888889,
       "release_pts": 0,
       "wiki_pts": 0.5798,
+      "youtube_pts": 0.0,
+      "youtube_views": 200353461,
+      "youtube_subscribers": 366000,
+      "youtube_videos": 18,
+      "delta_views": null,
       "total_pts": 9.468689,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "30ee971c-651d-5cea-911e-b5f8f347f21d",
@@ -1424,9 +1666,14 @@
       "deezer_pts": 2.222222,
       "release_pts": 0,
       "wiki_pts": 0.3766,
-      "total_pts": 2.598822,
+      "youtube_pts": 8.888889,
+      "youtube_views": 866606169,
+      "youtube_subscribers": 1230000,
+      "youtube_videos": 193,
+      "delta_views": null,
+      "total_pts": 11.487711,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "d2ae3dca-1099-5e91-aa14-e9bc935d6c66",
@@ -1435,9 +1682,14 @@
       "deezer_pts": 17.777778,
       "release_pts": 0,
       "wiki_pts": 0.754,
-      "total_pts": 18.531778,
+      "youtube_pts": 6.666667,
+      "youtube_views": 500758724,
+      "youtube_subscribers": 714000,
+      "youtube_videos": 272,
+      "delta_views": null,
+      "total_pts": 25.198445,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "a89b54b6-97d7-5aa2-94f7-916abc5c57cc",
@@ -1446,9 +1698,14 @@
       "deezer_pts": 15.555556,
       "release_pts": 0,
       "wiki_pts": 5.2126,
-      "total_pts": 20.768156,
+      "youtube_pts": 13.333333,
+      "youtube_views": 10157674740,
+      "youtube_subscribers": 12800000,
+      "youtube_videos": 2530,
+      "delta_views": null,
+      "total_pts": 34.101489,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "d20d0823-e0d2-54cf-bdd6-e1c3a6f92e27",
@@ -1457,9 +1714,14 @@
       "deezer_pts": 24.444444,
       "release_pts": 0,
       "wiki_pts": 2.7372,
-      "total_pts": 27.181644,
+      "youtube_pts": 11.111111,
+      "youtube_views": 4364567925,
+      "youtube_subscribers": 4270000,
+      "youtube_videos": 284,
+      "delta_views": null,
+      "total_pts": 38.292755,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "589b8c37-8cc6-57c6-a969-d653c033787a",
@@ -1468,9 +1730,14 @@
       "deezer_pts": 33.333333,
       "release_pts": 0,
       "wiki_pts": 6.1262,
-      "total_pts": 39.459533,
+      "youtube_pts": 20.0,
+      "youtube_views": 23516398327,
+      "youtube_subscribers": 25600000,
+      "youtube_videos": 1222,
+      "delta_views": null,
+      "total_pts": 59.459533,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "2239a016-217a-5293-91a0-0b494699ca6d",
@@ -1479,9 +1746,14 @@
       "deezer_pts": 40.0,
       "release_pts": 0,
       "wiki_pts": 5.0272,
-      "total_pts": 45.0272,
+      "youtube_pts": 15.555556,
+      "youtube_views": 11708471177,
+      "youtube_subscribers": 19200000,
+      "youtube_videos": 1727,
+      "delta_views": null,
+      "total_pts": 60.582756,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "61d76217-83cf-5e3a-81cf-54b43846f1f2",
@@ -1490,9 +1762,14 @@
       "deezer_pts": 33.333333,
       "release_pts": 0,
       "wiki_pts": 6.0022,
-      "total_pts": 39.335533,
+      "youtube_pts": 17.777778,
+      "youtube_views": 12636808406,
+      "youtube_subscribers": 11900000,
+      "youtube_videos": 201,
+      "delta_views": null,
+      "total_pts": 57.113311,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "a74c13e4-2048-5744-bca6-1e15fc211092",
@@ -1501,9 +1778,14 @@
       "deezer_pts": 8.888889,
       "release_pts": 0,
       "wiki_pts": 1.2458,
-      "total_pts": 10.134689,
+      "youtube_pts": 2.222222,
+      "youtube_views": 156044026,
+      "youtube_subscribers": 274000,
+      "youtube_videos": 210,
+      "delta_views": null,
+      "total_pts": 12.356911,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "43b21afa-bd90-56b5-96a4-28e76406c5d9",
@@ -1512,9 +1794,14 @@
       "deezer_pts": 15.555556,
       "release_pts": 0,
       "wiki_pts": 0.8234,
-      "total_pts": 16.378956,
+      "youtube_pts": 4.444444,
+      "youtube_views": 203494901,
+      "youtube_subscribers": 450000,
+      "youtube_videos": 98,
+      "delta_views": null,
+      "total_pts": 20.8234,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "7e20dd8c-cdb6-5e84-92bf-188423519641",
@@ -1523,9 +1810,14 @@
       "deezer_pts": 20.0,
       "release_pts": 0,
       "wiki_pts": 1.6594,
-      "total_pts": 21.6594,
+      "youtube_pts": 8.888889,
+      "youtube_views": 1111786497,
+      "youtube_subscribers": 1340000,
+      "youtube_videos": 17,
+      "delta_views": null,
+      "total_pts": 30.548289,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "a00b6ddd-bd11-5695-a4e4-da85bcabefa8",
@@ -1534,9 +1826,14 @@
       "deezer_pts": 8.888889,
       "release_pts": 0,
       "wiki_pts": 1.5006,
-      "total_pts": 10.389489,
+      "youtube_pts": 6.666667,
+      "youtube_views": 430281188,
+      "youtube_subscribers": 1140000,
+      "youtube_videos": 712,
+      "delta_views": null,
+      "total_pts": 17.056156,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "9bcfe91b-f999-55c8-a077-50de43cad2de",
@@ -1545,9 +1842,14 @@
       "deezer_pts": 0.0,
       "release_pts": 0,
       "wiki_pts": 0.3874,
+      "youtube_pts": 0.0,
+      "youtube_views": 79377160,
+      "youtube_subscribers": 1100000,
+      "youtube_videos": 26,
+      "delta_views": null,
       "total_pts": 0.3874,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "4011354e-0479-566b-be31-df8108f85d60",
@@ -1556,9 +1858,14 @@
       "deezer_pts": 35.555556,
       "release_pts": 0,
       "wiki_pts": 4.1268,
-      "total_pts": 45.682356,
+      "youtube_pts": 20.0,
+      "youtube_views": 51233140375,
+      "youtube_subscribers": 53500000,
+      "youtube_videos": 190,
+      "delta_views": null,
+      "total_pts": 65.682356,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "e95e21a6-49ae-5394-9414-19fda0649e11",
@@ -1567,9 +1874,14 @@
       "deezer_pts": 33.333333,
       "release_pts": 0,
       "wiki_pts": 6.2402,
-      "total_pts": 39.573533,
+      "youtube_pts": 17.777778,
+      "youtube_views": 40338370659,
+      "youtube_subscribers": 54800000,
+      "youtube_videos": 422,
+      "delta_views": null,
+      "total_pts": 57.351311,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "46e12993-b1d6-587a-b5fa-370df026ddf0",
@@ -1578,9 +1890,14 @@
       "deezer_pts": 24.444444,
       "release_pts": 0,
       "wiki_pts": 1.729,
-      "total_pts": 32.173444,
+      "youtube_pts": 15.555556,
+      "youtube_views": 36141210271,
+      "youtube_subscribers": 41700000,
+      "youtube_videos": 169,
+      "delta_views": null,
+      "total_pts": 47.729,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "fce72f01-157e-54c3-b788-1667fe37f050",
@@ -1589,9 +1906,14 @@
       "deezer_pts": 33.333333,
       "release_pts": 0,
       "wiki_pts": 0.4984,
-      "total_pts": 33.831733,
+      "youtube_pts": 13.333333,
+      "youtube_views": 28774109804,
+      "youtube_subscribers": 35300000,
+      "youtube_videos": 399,
+      "delta_views": null,
+      "total_pts": 47.165066,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "ed003f06-f5f1-55da-a674-d0ae7a39d6a1",
@@ -1600,9 +1922,14 @@
       "deezer_pts": 26.666667,
       "release_pts": 0,
       "wiki_pts": 5.261,
-      "total_pts": 31.927667,
+      "youtube_pts": 8.888889,
+      "youtube_views": 7688608289,
+      "youtube_subscribers": 12300000,
+      "youtube_videos": 38,
+      "delta_views": null,
+      "total_pts": 40.816556,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "604c9961-2dbc-568b-8919-ea3e8879fcfb",
@@ -1611,9 +1938,14 @@
       "deezer_pts": 20.0,
       "release_pts": 0,
       "wiki_pts": 0.6442,
-      "total_pts": 20.6442,
+      "youtube_pts": 11.111111,
+      "youtube_views": 20117296450,
+      "youtube_subscribers": 15500000,
+      "youtube_videos": 186,
+      "delta_views": null,
+      "total_pts": 31.755311,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "26034c06-9773-5700-9316-74bd34443efb",
@@ -1622,9 +1954,14 @@
       "deezer_pts": 11.111111,
       "release_pts": 0,
       "wiki_pts": 0.4846,
-      "total_pts": 11.595711,
+      "youtube_pts": 4.444444,
+      "youtube_views": 1202255172,
+      "youtube_subscribers": 2940000,
+      "youtube_videos": 96,
+      "delta_views": null,
+      "total_pts": 16.040155,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "cf41db1d-9570-52f3-82a5-f128b76db2ac",
@@ -1633,9 +1970,14 @@
       "deezer_pts": 11.111111,
       "release_pts": 0,
       "wiki_pts": 0.2466,
-      "total_pts": 11.357711,
+      "youtube_pts": 6.666667,
+      "youtube_views": 3585485443,
+      "youtube_subscribers": 3980000,
+      "youtube_videos": 145,
+      "delta_views": null,
+      "total_pts": 18.024378,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "19b34604-db34-52dc-a449-7884b7794e9f",
@@ -1644,9 +1986,14 @@
       "deezer_pts": 4.444444,
       "release_pts": 0,
       "wiki_pts": 0.1534,
-      "total_pts": 4.597844,
+      "youtube_pts": 2.222222,
+      "youtube_views": 751092878,
+      "youtube_subscribers": 1600000,
+      "youtube_videos": 117,
+      "delta_views": null,
+      "total_pts": 6.820066,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "bf7e1215-fe3b-5488-b675-92ac5dae8b06",
@@ -1655,9 +2002,14 @@
       "deezer_pts": 0.0,
       "release_pts": 0,
       "wiki_pts": 0.0794,
+      "youtube_pts": 0.0,
+      "youtube_views": 48008394,
+      "youtube_subscribers": 217000,
+      "youtube_videos": 52,
+      "delta_views": null,
       "total_pts": 0.0794,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "4d67009c-1182-504f-8dae-2f578857a108",
@@ -1666,9 +2018,14 @@
       "deezer_pts": 37.777778,
       "release_pts": 0,
       "wiki_pts": 14.7086,
-      "total_pts": 52.486378,
+      "youtube_pts": 11.111111,
+      "youtube_views": 1159738809,
+      "youtube_subscribers": 1870000,
+      "youtube_videos": 441,
+      "delta_views": null,
+      "total_pts": 63.597489,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "b0ad1aa5-f368-5bf0-8181-1660637d1727",
@@ -1677,9 +2034,14 @@
       "deezer_pts": 31.111111,
       "release_pts": 0,
       "wiki_pts": 1.1308,
-      "total_pts": 32.241911,
+      "youtube_pts": 17.777778,
+      "youtube_views": 6399992913,
+      "youtube_subscribers": 4190000,
+      "youtube_videos": 143,
+      "delta_views": null,
+      "total_pts": 50.019689,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "5a4fe8f8-0857-5312-b4e4-e16b31e1725b",
@@ -1688,9 +2050,14 @@
       "deezer_pts": 28.888889,
       "release_pts": 0,
       "wiki_pts": 2.8946,
-      "total_pts": 41.783489,
+      "youtube_pts": 20.0,
+      "youtube_views": 6511352650,
+      "youtube_subscribers": 4380000,
+      "youtube_videos": 185,
+      "delta_views": null,
+      "total_pts": 61.783489,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "ed99bdf6-ec93-5c00-bb0e-bf309185d627",
@@ -1699,9 +2066,14 @@
       "deezer_pts": 28.888889,
       "release_pts": 0,
       "wiki_pts": 3.8424,
-      "total_pts": 32.731289,
+      "youtube_pts": 13.333333,
+      "youtube_views": 2232297866,
+      "youtube_subscribers": 2870000,
+      "youtube_videos": 279,
+      "delta_views": null,
+      "total_pts": 46.064622,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "b1cdf25d-4ece-5c5c-9264-5299f379ea32",
@@ -1710,9 +2082,14 @@
       "deezer_pts": 26.666667,
       "release_pts": 0,
       "wiki_pts": 1.3156,
-      "total_pts": 27.982267,
+      "youtube_pts": 15.555556,
+      "youtube_views": 3636851319,
+      "youtube_subscribers": 3240000,
+      "youtube_videos": 25,
+      "delta_views": null,
+      "total_pts": 43.537823,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "5dd8e3d8-7930-5705-871a-9cdb7e103e78",
@@ -1721,9 +2098,14 @@
       "deezer_pts": 15.555556,
       "release_pts": 0,
       "wiki_pts": 2.583,
-      "total_pts": 18.138556,
+      "youtube_pts": 8.888889,
+      "youtube_views": 388475721,
+      "youtube_subscribers": 404000,
+      "youtube_videos": 324,
+      "delta_views": null,
+      "total_pts": 27.027445,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "c0d4b8ba-0aad-5122-a236-7f8a16d665c2",
@@ -1732,9 +2114,14 @@
       "deezer_pts": 17.777778,
       "release_pts": 0,
       "wiki_pts": 1.7486,
-      "total_pts": 19.526378,
+      "youtube_pts": 6.666667,
+      "youtube_views": 358539679,
+      "youtube_subscribers": 306000,
+      "youtube_videos": 412,
+      "delta_views": null,
+      "total_pts": 26.193045,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "f2234e81-6363-5376-91a0-5fdf0b934b8b",
@@ -1743,9 +2130,14 @@
       "deezer_pts": 0.0,
       "release_pts": 0,
       "wiki_pts": 0.0812,
+      "youtube_pts": 0.0,
+      "youtube_views": 26469379,
+      "youtube_subscribers": 32000,
+      "youtube_videos": 117,
+      "delta_views": null,
       "total_pts": 0.0812,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "5aafd60f-abce-5507-955f-e588966c68c4",
@@ -1754,9 +2146,14 @@
       "deezer_pts": 8.888889,
       "release_pts": 0,
       "wiki_pts": 0.6032,
-      "total_pts": 9.492089,
+      "youtube_pts": 2.222222,
+      "youtube_views": 65800668,
+      "youtube_subscribers": 182000,
+      "youtube_videos": 242,
+      "delta_views": null,
+      "total_pts": 11.714311,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "cedeb77a-7e84-5c7a-a23f-71f5755c07a7",
@@ -1765,9 +2162,14 @@
       "deezer_pts": 4.444444,
       "release_pts": 0,
       "wiki_pts": 0.4464,
-      "total_pts": 4.890844,
+      "youtube_pts": 4.444444,
+      "youtube_views": 187102264,
+      "youtube_subscribers": 305000,
+      "youtube_videos": 288,
+      "delta_views": null,
+      "total_pts": 9.335288,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "2847bbdd-f8c0-5dba-b75d-4446e7da20de",
@@ -1776,9 +2178,14 @@
       "deezer_pts": 37.777778,
       "release_pts": 0,
       "wiki_pts": 1.5114,
-      "total_pts": 39.289178,
+      "youtube_pts": 17.777778,
+      "youtube_views": 19590525115,
+      "youtube_subscribers": 19700000,
+      "youtube_videos": 109,
+      "delta_views": null,
+      "total_pts": 57.066956,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "7c03e3e8-4e1c-5ebe-8ced-b0b455059e48",
@@ -1787,9 +2194,14 @@
       "deezer_pts": 37.777778,
       "release_pts": 5,
       "wiki_pts": 1.4582,
-      "total_pts": 44.235978,
+      "youtube_pts": 20.0,
+      "youtube_views": 24262020353,
+      "youtube_subscribers": 28000000,
+      "youtube_videos": 1164,
+      "delta_views": null,
+      "total_pts": 64.235978,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "d1c35ac2-1587-5b64-850d-c4af43379308",
@@ -1798,9 +2210,14 @@
       "deezer_pts": 22.222222,
       "release_pts": 0,
       "wiki_pts": 1.4166,
-      "total_pts": 23.638822,
+      "youtube_pts": 13.333333,
+      "youtube_views": 7659264448,
+      "youtube_subscribers": 20500000,
+      "youtube_videos": 252,
+      "delta_views": null,
+      "total_pts": 36.972155,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "f80daa20-046d-5183-815d-f1bf7b24134d",
@@ -1809,9 +2226,14 @@
       "deezer_pts": 22.222222,
       "release_pts": 0,
       "wiki_pts": 0.7404,
-      "total_pts": 22.962622,
+      "youtube_pts": 15.555556,
+      "youtube_views": 18170584973,
+      "youtube_subscribers": 58800000,
+      "youtube_videos": 600,
+      "delta_views": null,
+      "total_pts": 38.518178,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "fcb5843b-59be-52fc-857b-94030357ddda",
@@ -1820,9 +2242,14 @@
       "deezer_pts": 28.888889,
       "release_pts": 0,
       "wiki_pts": 0.7802,
-      "total_pts": 29.669089,
+      "youtube_pts": 11.111111,
+      "youtube_views": 5232070172,
+      "youtube_subscribers": 7240000,
+      "youtube_videos": 397,
+      "delta_views": null,
+      "total_pts": 40.7802,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "4a08b970-9940-5d10-947b-5f53ea1590bb",
@@ -1831,9 +2258,14 @@
       "deezer_pts": 17.777778,
       "release_pts": 0,
       "wiki_pts": 2.2422,
-      "total_pts": 20.019978,
+      "youtube_pts": 8.888889,
+      "youtube_views": 1158203270,
+      "youtube_subscribers": 1530000,
+      "youtube_videos": 353,
+      "delta_views": null,
+      "total_pts": 28.908867,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "4aeba8c8-3cc1-510c-a349-66c23cc4859f",
@@ -1842,9 +2274,14 @@
       "deezer_pts": 4.444444,
       "release_pts": 0,
       "wiki_pts": 0.1688,
+      "youtube_pts": 0.0,
+      "youtube_views": 25837499,
+      "youtube_subscribers": 96500,
+      "youtube_videos": 113,
+      "delta_views": null,
       "total_pts": 4.613244,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "bda6aa65-d726-5f89-8efb-0178406d4355",
@@ -1853,9 +2290,14 @@
       "deezer_pts": 13.333333,
       "release_pts": 0,
       "wiki_pts": 0.5902,
-      "total_pts": 13.923533,
+      "youtube_pts": 2.222222,
+      "youtube_views": 313035553,
+      "youtube_subscribers": 469000,
+      "youtube_videos": 45,
+      "delta_views": null,
+      "total_pts": 16.145755,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "c633386d-1818-5edb-907e-bd45400a745d",
@@ -1864,9 +2306,14 @@
       "deezer_pts": 6.666667,
       "release_pts": 0,
       "wiki_pts": 0.642,
-      "total_pts": 7.308667,
+      "youtube_pts": 6.666667,
+      "youtube_views": 554969380,
+      "youtube_subscribers": 1370000,
+      "youtube_videos": 148,
+      "delta_views": null,
+      "total_pts": 13.975334,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "374263bf-c80a-5de6-8cc5-93447dd7fa90",
@@ -1875,9 +2322,14 @@
       "deezer_pts": 8.888889,
       "release_pts": 0,
       "wiki_pts": 0.2128,
-      "total_pts": 9.101689,
+      "youtube_pts": 4.444444,
+      "youtube_views": 427067869,
+      "youtube_subscribers": 909000,
+      "youtube_videos": 109,
+      "delta_views": null,
+      "total_pts": 13.546133,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "59365049-f5b0-5a1f-98ce-5438ae57afa8",
@@ -1886,9 +2338,14 @@
       "deezer_pts": 33.333333,
       "release_pts": 0,
       "wiki_pts": 3.9198,
-      "total_pts": 37.253133,
+      "youtube_pts": 15.555556,
+      "youtube_views": 5563094591,
+      "youtube_subscribers": 5520000,
+      "youtube_videos": 204,
+      "delta_views": null,
+      "total_pts": 52.808689,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "a4a9b6a7-10ec-5b7e-8f79-a546a907aa18",
@@ -1897,9 +2354,14 @@
       "deezer_pts": 33.333333,
       "release_pts": 0,
       "wiki_pts": 2.1236,
-      "total_pts": 35.456933,
+      "youtube_pts": 17.777778,
+      "youtube_views": 8322521480,
+      "youtube_subscribers": 9620000,
+      "youtube_videos": 90,
+      "delta_views": null,
+      "total_pts": 53.234711,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "970c4416-f684-5778-9cdd-79d03118466d",
@@ -1908,9 +2370,14 @@
       "deezer_pts": 31.111111,
       "release_pts": 0,
       "wiki_pts": 4.6084,
-      "total_pts": 35.719511,
+      "youtube_pts": 13.333333,
+      "youtube_views": 3516370159,
+      "youtube_subscribers": 3850000,
+      "youtube_videos": 45,
+      "delta_views": null,
+      "total_pts": 49.052844,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "5a613b9d-fc3f-53bc-8997-4e25ac258379",
@@ -1919,9 +2386,14 @@
       "deezer_pts": 33.333333,
       "release_pts": 0,
       "wiki_pts": 7.4858,
-      "total_pts": 43.819133,
+      "youtube_pts": 20.0,
+      "youtube_views": 12582636288,
+      "youtube_subscribers": 19200000,
+      "youtube_videos": 49,
+      "delta_views": null,
+      "total_pts": 63.819133,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "55b08499-77e2-5b96-8373-089fe837f068",
@@ -1930,9 +2402,14 @@
       "deezer_pts": 24.444444,
       "release_pts": 0,
       "wiki_pts": 2.3146,
-      "total_pts": 26.759044,
+      "youtube_pts": 11.111111,
+      "youtube_views": 2246150173,
+      "youtube_subscribers": 2100000,
+      "youtube_videos": 26,
+      "delta_views": null,
+      "total_pts": 37.870155,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "0a6458c5-1fad-519a-9adb-bbcde4f5e278",
@@ -1941,9 +2418,14 @@
       "deezer_pts": 11.111111,
       "release_pts": 0,
       "wiki_pts": 0.4234,
-      "total_pts": 11.534511,
+      "youtube_pts": 4.444444,
+      "youtube_views": 49709470,
+      "youtube_subscribers": 157000,
+      "youtube_videos": 41,
+      "delta_views": null,
+      "total_pts": 15.978955,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "913d8aae-dfa0-55bd-94e6-d8f7358e5354",
@@ -1952,9 +2434,14 @@
       "deezer_pts": 17.777778,
       "release_pts": 0,
       "wiki_pts": 1.1722,
-      "total_pts": 18.949978,
+      "youtube_pts": 8.888889,
+      "youtube_views": 136217940,
+      "youtube_subscribers": 317000,
+      "youtube_videos": 90,
+      "delta_views": null,
+      "total_pts": 27.838867,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "c2f396fd-1ddc-57f6-be09-9d53c2ec7a38",
@@ -1963,9 +2450,14 @@
       "deezer_pts": 8.888889,
       "release_pts": 0,
       "wiki_pts": 0.4094,
-      "total_pts": 9.298289,
+      "youtube_pts": 6.666667,
+      "youtube_views": 68497305,
+      "youtube_subscribers": 143000,
+      "youtube_videos": 25,
+      "delta_views": null,
+      "total_pts": 15.964956,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "55b5e8e9-c9fc-55c8-9d6c-95ba47e587a3",
@@ -1974,9 +2466,14 @@
       "deezer_pts": 6.666667,
       "release_pts": 0,
       "wiki_pts": 0.1604,
-      "total_pts": 6.827067,
+      "youtube_pts": 2.222222,
+      "youtube_views": 27923712,
+      "youtube_subscribers": 64600,
+      "youtube_videos": 160,
+      "delta_views": null,
+      "total_pts": 9.049289,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "30d72d9e-9d67-50f4-a6dc-3e8091234c65",
@@ -1985,9 +2482,14 @@
       "deezer_pts": 0.0,
       "release_pts": 0,
       "wiki_pts": 0.4332,
+      "youtube_pts": 0.0,
+      "youtube_views": 13325397,
+      "youtube_subscribers": 36000,
+      "youtube_videos": 56,
+      "delta_views": null,
       "total_pts": 0.4332,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "779d33b8-b740-50f2-b70f-ec2f88bf1e03",
@@ -1996,9 +2498,14 @@
       "deezer_pts": 40.0,
       "release_pts": 0,
       "wiki_pts": 9.4834,
-      "total_pts": 49.4834,
+      "youtube_pts": 17.777778,
+      "youtube_views": 30317032246,
+      "youtube_subscribers": 86900000,
+      "youtube_videos": 3143,
+      "delta_views": null,
+      "total_pts": 67.261178,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "0932e044-039f-5dd9-b7a0-26b536699bda",
@@ -2007,9 +2514,14 @@
       "deezer_pts": 33.333333,
       "release_pts": 0,
       "wiki_pts": 3.6322,
-      "total_pts": 36.965533,
+      "youtube_pts": 20.0,
+      "youtube_views": 43417733921,
+      "youtube_subscribers": 102000000,
+      "youtube_videos": 668,
+      "delta_views": null,
+      "total_pts": 56.965533,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "8a6d87d7-de5d-5e44-8f4b-2e241ef05c8a",
@@ -2018,9 +2530,14 @@
       "deezer_pts": 24.444444,
       "release_pts": 0,
       "wiki_pts": 1.5578,
-      "total_pts": 26.002244,
+      "youtube_pts": 13.333333,
+      "youtube_views": 9805046483,
+      "youtube_subscribers": 19600000,
+      "youtube_videos": 2660,
+      "delta_views": null,
+      "total_pts": 39.335577,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "e3056f28-90ce-5547-a185-b82a87b07af7",
@@ -2029,9 +2546,14 @@
       "deezer_pts": 31.111111,
       "release_pts": 0,
       "wiki_pts": 2.325,
-      "total_pts": 33.436111,
+      "youtube_pts": 15.555556,
+      "youtube_views": 14044951791,
+      "youtube_subscribers": 26000000,
+      "youtube_videos": 2467,
+      "delta_views": null,
+      "total_pts": 48.991667,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "38080d34-8022-5160-b17c-b4aa1f2828e7",
@@ -2040,9 +2562,14 @@
       "deezer_pts": 17.777778,
       "release_pts": 0,
       "wiki_pts": 0.9684,
-      "total_pts": 18.746178,
+      "youtube_pts": 11.111111,
+      "youtube_views": 9130517549,
+      "youtube_subscribers": 18300000,
+      "youtube_videos": 4104,
+      "delta_views": null,
+      "total_pts": 29.857289,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "c62825f0-f755-5ac0-98d4-b5b4a0fa99a4",
@@ -2051,9 +2578,14 @@
       "deezer_pts": 22.222222,
       "release_pts": 0,
       "wiki_pts": 1.599,
-      "total_pts": 23.821222,
+      "youtube_pts": 6.666667,
+      "youtube_views": 7061689953,
+      "youtube_subscribers": 9110000,
+      "youtube_videos": 2059,
+      "delta_views": null,
+      "total_pts": 30.487889,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "3910cb83-bb9e-5f73-8f16-bb32f593ed47",
@@ -2062,9 +2594,14 @@
       "deezer_pts": 17.777778,
       "release_pts": 0,
       "wiki_pts": 1.8042,
-      "total_pts": 19.581978,
+      "youtube_pts": 8.888889,
+      "youtube_views": 7279347115,
+      "youtube_subscribers": 9190000,
+      "youtube_videos": 3539,
+      "delta_views": null,
+      "total_pts": 28.470867,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "9b0edb6f-ae63-5e15-9fa1-f4e9a141976e",
@@ -2073,9 +2610,14 @@
       "deezer_pts": 6.666667,
       "release_pts": 0,
       "wiki_pts": 0.266,
-      "total_pts": 6.932667,
+      "youtube_pts": 4.444444,
+      "youtube_views": 2063379512,
+      "youtube_subscribers": 2170000,
+      "youtube_videos": 2019,
+      "delta_views": null,
+      "total_pts": 11.377111,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "6e6481cb-1149-5bf3-9b46-b2675ab8a798",
@@ -2084,9 +2626,14 @@
       "deezer_pts": 0.0,
       "release_pts": 0,
       "wiki_pts": 0.1604,
+      "youtube_pts": 0.0,
+      "youtube_views": 475841760,
+      "youtube_subscribers": 863000,
+      "youtube_videos": 1772,
+      "delta_views": null,
       "total_pts": 0.1604,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "2546b023-da04-5662-86f6-4206891dc006",
@@ -2095,9 +2642,14 @@
       "deezer_pts": 6.666667,
       "release_pts": 0,
       "wiki_pts": 0.1878,
-      "total_pts": 6.854467,
+      "youtube_pts": 2.222222,
+      "youtube_views": 742382134,
+      "youtube_subscribers": 1780000,
+      "youtube_videos": 1422,
+      "delta_views": null,
+      "total_pts": 9.076689,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "17741396-6dae-5444-abd8-4c85b74cf720",
@@ -2106,9 +2658,14 @@
       "deezer_pts": 40.0,
       "release_pts": 0,
       "wiki_pts": 1.0368,
-      "total_pts": 41.0368,
+      "youtube_pts": 20.0,
+      "youtube_views": 4208248690,
+      "youtube_subscribers": 7680000,
+      "youtube_videos": 326,
+      "delta_views": null,
+      "total_pts": 61.0368,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "b6be322d-54d5-5871-8282-dc735cf4c366",
@@ -2117,9 +2674,14 @@
       "deezer_pts": 31.111111,
       "release_pts": 0,
       "wiki_pts": 0.7128,
-      "total_pts": 31.823911,
+      "youtube_pts": 15.555556,
+      "youtube_views": 1820421192,
+      "youtube_subscribers": 525000,
+      "youtube_videos": 76,
+      "delta_views": null,
+      "total_pts": 47.379467,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "a61f5db1-90e4-581c-b853-3699323a8bec",
@@ -2128,9 +2690,14 @@
       "deezer_pts": 31.111111,
       "release_pts": 0,
       "wiki_pts": 0.8522,
-      "total_pts": 31.963311,
+      "youtube_pts": 17.777778,
+      "youtube_views": 2632383541,
+      "youtube_subscribers": 5260000,
+      "youtube_videos": 232,
+      "delta_views": null,
+      "total_pts": 49.741089,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "1bb248b2-3c12-50a3-8f15-d5ff2a06d528",
@@ -2139,9 +2706,14 @@
       "deezer_pts": 31.111111,
       "release_pts": 0,
       "wiki_pts": 0.8832,
-      "total_pts": 31.994311,
+      "youtube_pts": 13.333333,
+      "youtube_views": 1086031843,
+      "youtube_subscribers": 1830000,
+      "youtube_videos": 62,
+      "delta_views": null,
+      "total_pts": 45.327644,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "15df642a-2aab-5896-8f24-3115f88bf0be",
@@ -2150,9 +2722,14 @@
       "deezer_pts": 15.555556,
       "release_pts": 0,
       "wiki_pts": 0.402,
-      "total_pts": 15.957556,
+      "youtube_pts": 8.888889,
+      "youtube_views": 57033106,
+      "youtube_subscribers": 306000,
+      "youtube_videos": 194,
+      "delta_views": null,
+      "total_pts": 24.846445,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "364ecf37-beda-57d9-874c-45c212db8a31",
@@ -2161,9 +2738,14 @@
       "deezer_pts": 11.111111,
       "release_pts": 0,
       "wiki_pts": 0.7486,
-      "total_pts": 11.859711,
+      "youtube_pts": 11.111111,
+      "youtube_views": 82609766,
+      "youtube_subscribers": 349000,
+      "youtube_videos": 102,
+      "delta_views": null,
+      "total_pts": 22.970822,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "16b1cf89-3f81-5da2-ac1f-5d96a56694f1",
@@ -2172,9 +2754,14 @@
       "deezer_pts": 4.444444,
       "release_pts": 0,
       "wiki_pts": 0.2556,
-      "total_pts": 4.700044,
+      "youtube_pts": 2.222222,
+      "youtube_views": 8665759,
+      "youtube_subscribers": 70400,
+      "youtube_videos": 90,
+      "delta_views": null,
+      "total_pts": 6.922266,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "b7dd5f91-4b99-5e2e-8e9b-c94afb9c80f0",
@@ -2183,9 +2770,14 @@
       "deezer_pts": 11.111111,
       "release_pts": 0,
       "wiki_pts": 0.1206,
-      "total_pts": 11.231711,
+      "youtube_pts": 4.444444,
+      "youtube_views": 14934847,
+      "youtube_subscribers": 111000,
+      "youtube_videos": 23,
+      "delta_views": null,
+      "total_pts": 15.676155,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "6b0a51a1-0a7d-5086-8bf1-9e531d283e4e",
@@ -2194,9 +2786,14 @@
       "deezer_pts": 22.222222,
       "release_pts": 0,
       "wiki_pts": 0.104,
-      "total_pts": 22.326222,
+      "youtube_pts": 6.666667,
+      "youtube_views": 26674008,
+      "youtube_subscribers": 201000,
+      "youtube_videos": 198,
+      "delta_views": null,
+      "total_pts": 28.992889,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     },
     {
       "artist_id": "a3220407-a76d-5861-a95e-b95dfcbfd0d6",
@@ -2205,9 +2802,14 @@
       "deezer_pts": 2.222222,
       "release_pts": 0,
       "wiki_pts": 0.1446,
+      "youtube_pts": 0.0,
+      "youtube_views": 6042281,
+      "youtube_subscribers": 44600,
+      "youtube_videos": 240,
+      "delta_views": null,
       "total_pts": 2.366822,
       "status": "provisional",
-      "scoring_version": "v2.1"
+      "scoring_version": "v2.2"
     }
   ]
 }

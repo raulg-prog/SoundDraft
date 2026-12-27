@@ -7,13 +7,16 @@ import {
   Star,
   UserCheck,
   X,
+  Youtube,
 } from "lucide-react";
+import { SCORING_VERSION } from "@shared/types";
 import { COMPONENT_COLORS, type LeagueTeam } from "@/lib/constants";
 import {
   GENRE_META,
   SNAPSHOT,
   describeApplePlacement,
   estimateWeeklyWikiViews,
+  formatCompactNumber,
   formatFullDate,
   formatPts,
   formatShortDate,
@@ -51,6 +54,22 @@ export function ArtistDrawer({
   const genreMeta = GENRE_META[artist.primary_genre];
   const hasUnknown = !sc || sc.total_pts === null;
 
+  const ytSublabel =
+    sc?.youtube_views === null || sc?.youtube_views === undefined
+      ? "Channel views unavailable"
+      : [
+          `${formatCompactNumber(sc.youtube_views)} views`,
+          sc.youtube_subscribers !== null ? `${formatCompactNumber(sc.youtube_subscribers)} subs` : null,
+          sc.youtube_videos !== null ? `${formatCompactNumber(sc.youtube_videos)} videos` : null,
+        ]
+          .filter(Boolean)
+          .join(" · ");
+
+  const ytRule =
+    sc?.delta_views !== null && sc?.delta_views !== undefined
+      ? `7-day view delta (${formatCompactNumber(sc.delta_views)}) percentile within ${artist.primary_genre}.`
+      : `Within-genre percentile of baseline channel views (${SNAPSHOT.youtube_basis}). Switches to 7-day deltas when paired snapshots exist.`;
+
   const components = [
     {
       id: "apple",
@@ -86,6 +105,16 @@ export function ArtistDrawer({
       max: 20,
       icon: Disc3,
       color: COMPONENT_COLORS.release,
+    },
+    {
+      id: "youtube",
+      label: "YouTube Channel Stats",
+      sublabel: ytSublabel,
+      rule: ytRule,
+      value: sc?.youtube_pts ?? null,
+      max: 20,
+      icon: Youtube,
+      color: COMPONENT_COLORS.youtube,
     },
     {
       id: "wiki",
@@ -170,7 +199,7 @@ export function ArtistDrawer({
                 <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wider text-zinc-400">
                   <span>Weekly Score</span>
                   <span className="rounded border border-white/10 bg-white/[0.05] px-1.5 py-0.5 font-mono text-[10px] text-zinc-300">
-                    {sc?.scoring_version ?? "v2.1"}
+                    {sc?.scoring_version ?? SCORING_VERSION}
                   </span>
                   {sc?.status && (
                     <span className="rounded border border-amber-500/25 bg-amber-500/10 px-1.5 py-0.5 font-mono text-[10px] text-amber-300">
@@ -189,6 +218,11 @@ export function ArtistDrawer({
               </div>
               <div className="text-right text-[11px] leading-relaxed text-zinc-500">
                 <div>Charts/Deezer: {formatShortDate(SNAPSHOT.charts_and_deezer)}</div>
+                {SNAPSHOT.youtube && (
+                  <div>
+                    YouTube: {formatShortDate(SNAPSHOT.youtube)} · {SNAPSHOT.youtube_basis}
+                  </div>
+                )}
                 <div>
                   Rel/Wiki: {formatShortDate(SNAPSHOT.releases_and_views[0])}–
                   {formatShortDate(SNAPSHOT.releases_and_views[1])}
@@ -201,8 +235,9 @@ export function ArtistDrawer({
                 apple={sc?.apple_pts ?? null}
                 deezer={sc?.deezer_pts ?? null}
                 release={sc?.release_pts ?? null}
+                youtube={sc?.youtube_pts ?? null}
                 wiki={sc?.wiki_pts ?? null}
-                maxScale={75}
+                maxScale={95}
                 height="lg"
               />
               <div className="mt-2.5 flex flex-wrap gap-x-4 gap-y-1 text-[11px] text-zinc-400">
@@ -219,6 +254,10 @@ export function ArtistDrawer({
                   Release
                 </span>
                 <span className="inline-flex items-center gap-1.5">
+                  <span className="h-2 w-2 rounded-full bg-amber-400" />
+                  YouTube
+                </span>
+                <span className="inline-flex items-center gap-1.5">
                   <span className="h-2 w-2 rounded-full bg-sky-400" />
                   Wiki
                 </span>
@@ -232,10 +271,10 @@ export function ArtistDrawer({
             )}
           </div>
 
-          {/* 4 Component Cards */}
+          {/* 5 Component Cards */}
           <div className="space-y-3">
             <h3 className="text-xs font-semibold uppercase tracking-wider text-zinc-400">
-              v2.1 Component Breakdown
+              {SCORING_VERSION} Component Breakdown
             </h3>
             {components.map((comp) => {
               const Icon = comp.icon;
@@ -290,6 +329,22 @@ export function ArtistDrawer({
               Verified Source IDs
             </h3>
             <div className="grid grid-cols-1 gap-2 text-xs">
+              <div className="flex items-center justify-between gap-3 rounded-lg bg-white/[0.03] px-3 py-2">
+                <span className="text-zinc-400 shrink-0">YouTube Channel</span>
+                {artist.youtube_channel_id ? (
+                  <a
+                    href={`https://www.youtube.com/channel/${artist.youtube_channel_id}`}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1 font-mono text-[11px] text-amber-300 hover:text-amber-200 truncate"
+                  >
+                    <span className="truncate">{artist.youtube_channel_id}</span>
+                    <ExternalLink className="h-3 w-3 shrink-0" />
+                  </a>
+                ) : (
+                  <span className="font-mono text-zinc-500">—</span>
+                )}
+              </div>
               <div className="flex items-center justify-between rounded-lg bg-white/[0.03] px-3 py-2">
                 <span className="text-zinc-400">Deezer ID</span>
                 {artist.deezer_id ? (

@@ -9,6 +9,7 @@ import {
   Users,
   X,
 } from "lucide-react";
+import { SCORING_VERSION } from "@shared/types";
 import { TOTAL_PICKS } from "@/lib/constants";
 import { SNAPSHOT, formatPts, formatShortDate } from "@/lib/data";
 import type { DraftPhase, NavTab } from "@/lib/storage";
@@ -78,7 +79,7 @@ export function Sidebar({
           <div className="flex items-center gap-1.5 text-[11px] font-medium text-zinc-400">
             <span>Fantasy Music</span>
             <span className="rounded bg-white/[0.08] px-1.5 py-px font-mono text-[10px] font-semibold text-emerald-300">
-              v2.1
+              {SCORING_VERSION}
             </span>
           </div>
         </div>
@@ -222,6 +223,12 @@ export function Sidebar({
             <span>Charts / Deezer</span>
             <span className="font-mono text-zinc-400">{formatShortDate(SNAPSHOT.charts_and_deezer)}</span>
           </div>
+          {SNAPSHOT.youtube && (
+            <div className="flex items-center justify-between">
+              <span>YouTube ({SNAPSHOT.youtube_basis})</span>
+              <span className="font-mono text-zinc-400">{formatShortDate(SNAPSHOT.youtube)}</span>
+            </div>
+          )}
           <div className="flex items-center justify-between">
             <span>Rel. / Wiki</span>
             <span className="font-mono text-zinc-400">

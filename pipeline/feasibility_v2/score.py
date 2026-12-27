@@ -3,6 +3,8 @@
 import json
 import re
 from statistics import mean
+from datetime import date, timedelta
+from youtube import BASE
 
 from collect import CACHE, OLD, artists, norm, resolve
 
@@ -34,6 +36,40 @@ def percentile(x, values):
     if x is None or len(values) < 2:
         return None
     return (sum(v < x for v in values) + (values.count(x) - 1) / 2) / (len(values) - 1)
+
+
+def youtube_metrics(rows, base=BASE):
+    files = sorted(base.glob("????-??-??/stats.json"))
+    latest = files[-1] if files else None
+    day = date.fromisoformat(latest.parent.name) if latest else None
+    current = json.loads(latest.read_bytes()) if latest else {}
+    prior = base / str(day - timedelta(days=7)) / "stats.json" if day else None
+    past = json.loads(prior.read_bytes()) if prior and prior.exists() else {}
+    baseline = len(files) == 1
+    for r in rows:
+        item = current.get(r["artist"], {})
+        old = past.get(r["artist"], {})
+        views = item.get("viewCount")
+        previous = old.get("viewCount") if old.get("id") == item.get("id") else None
+        delta = None if None in (views, previous) else views - previous
+        r.update(
+            youtube_channel_id=item.get("id"),
+            youtube_views=views,
+            youtube_subscribers=item.get("subscriberCount"),
+            youtube_videos=item.get("videoCount"),
+            delta_views=delta,
+            youtube_date=day.isoformat() if day else None,
+            youtube_basis="baseline" if baseline else "weekly",
+        )
+    metric = "youtube_views" if baseline else "delta_views"
+    for r in rows:
+        values = [
+            a[metric]
+            for a in rows
+            if a["genre"] == r["genre"] and a[metric] is not None
+        ]
+        pct = percentile(r[metric], values)
+        r["youtube_pts"] = None if pct is None else round(20 * pct, 6)
 
 
 def build():
@@ -82,6 +118,7 @@ def build():
                 "views": None if None in daily else sum(daily),
             }
         )
+    youtube_metrics(rows)
     for r in rows:
         group = [a for a in rows if a["genre"] == r["genre"]]
         for k in ["fans", "average"]:
@@ -93,13 +130,15 @@ def build():
             else 20 * (r["fans_pct"] + r["average_pct"])
         )
         r["wiki"] = None if r["views"] is None else min(20, r["views"] / 5000)
-        parts = [r[k] for k in ("apple", "deezer", "release", "wiki")]
+        if r["deezer"] is not None:
+            r["deezer"] = round(r["deezer"], 6)
+        parts = [r[k] for k in ("apple", "deezer", "release", "wiki", "youtube_pts")]
         r["total"] = None if None in parts else round(sum(parts), 6)
     assert len(rows) == len({r["artist"] for r in rows}) == 100
     (CACHE / "scores.json").write_text(
         json.dumps(
             {
-                "version": "v2.1",
+                "version": "v2.2",
                 "songs_updated": ts,
                 "albums_updated": ta,
                 "rows": rows,
@@ -146,4 +185,3 @@ if __name__ == "__main__":
                 round(ranked[1]["total"], 2),
             )
     print("Incomplete:", [r["artist"] for r in rows if r["total"] is None])
-
